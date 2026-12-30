@@ -1,0 +1,1382 @@
+[
+  {
+    "request_id": "REQ-2026-001",
+    "emp_id": 1042,
+    "start_date": "1405-08-10",
+    "end_date": "1405-08-11",
+    "requested_days": 2,
+    "reason": "امور شخصی",
+    "substitute_id": 1043,
+    "manager_id": 1008,
+    "escalated_from_manager_id": null,
+    "substitute_approval": {
+      "status": "approved",
+      "decided_at": "1405-08-05T11:00:00",
+      "comment": "موردی نیست"
+    },
+    "manager_approval": {
+      "status": "approved",
+      "decided_at": "1405-08-05T14:20:00",
+      "comment": "تایید شد"
+    },
+    "overall_status": "approved",
+    "created_at": "1405-08-05T09:00:00"
+  },
+  {
+    "request_id": "REQ-2026-002",
+    "emp_id": 1042,
+    "start_date": "1405-11-01",
+    "end_date": "1405-11-02",
+    "requested_days": 2,
+    "reason": "سفر خانوادگی",
+    "substitute_id": 1043,
+    "manager_id": 1008,
+    "escalated_from_manager_id": null,
+    "substitute_approval": {
+      "status": "approved",
+      "decided_at": "1405-10-01T10:15:00",
+      "comment": "هماهنگ شد"
+    },
+    "manager_approval": {
+      "status": "pending",
+      "decided_at": null,
+      "comment": null
+    },
+    "overall_status": "pending_manager",
+    "created_at": "1405-10-01T09:00:00"
+  },
+  {
+    "request_id": "REQ-2026-003",
+    "emp_id": 1044,
+    "start_date": "1405-10-15",
+    "end_date": "1405-10-17",
+    "requested_days": 3,
+    "reason": "مسافرت",
+    "substitute_id": 1043,
+    "manager_id": 1008,
+    "escalated_from_manager_id": null,
+    "substitute_approval": {
+      "status": "approved",
+      "decided_at": "1405-10-01T12:00:00",
+      "comment": "تایید"
+    },
+    "manager_approval": {
+      "status": "approved",
+      "decided_at": "1405-10-01T15:30:00",
+      "comment": "تایید"
+    },
+    "overall_status": "approved",
+    "created_at": "1405-10-01T11:00:00"
+  },
+  {
+    "request_id": "REQ-2026-004",
+    "emp_id": 1050,
+    "start_date": "1405-10-20",
+    "end_date": "1405-10-22",
+    "requested_days": 2,
+    "reason": "کار اداری",
+    "substitute_id": 1045,
+    "manager_id": 1008,
+    "escalated_from_manager_id": null,
+    "substitute_approval": {
+      "status": "approved",
+      "decided_at": "1405-10-02T09:30:00",
+      "comment": "تایید شد"
+    },
+    "manager_approval": {
+      "status": "approved",
+      "decided_at": "1405-10-02T11:00:00",
+      "comment": "موافقت شد"
+    },
+    "overall_status": "approved",
+    "created_at": "1405-10-02T08:45:00"
+  },
+  {
+    "request_id": "REQ-2026-005",
+    "emp_id": 1010,
+    "start_date": "1405-10-25",
+    "end_date": "1405-10-27",
+    "requested_days": 3,
+    "reason": "مرخصی سالانه",
+    "substitute_id": 1015,
+    "manager_id": 1009,
+    "escalated_from_manager_id": null,
+    "substitute_approval": {
+      "status": "approved",
+      "decided_at": "1405-10-02T13:00:00",
+      "comment": "پوشش می‌دهم"
+    },
+    "manager_approval": {
+      "status": "approved",
+      "decided_at": "1405-10-02T16:00:00",
+      "comment": "تایید"
+    },
+    "overall_status": "approved",
+    "created_at": "1405-10-02T12:15:00"
+  },
+  {
+    "request_id": "REQ-2026-006",
+    "emp_id": 1051,
+    "start_date": "1405-10-12",
+    "end_date": "1405-10-13",
+    "requested_days": 2,
+    "reason": "مراسم خانوادگی",
+    "substitute_id": 1043,
+    "manager_id": 1008,
+    "escalated_from_manager_id": null,
+    "substitute_approval": {
+      "status": "pending",
+      "decided_at": null,
+      "comment": null
+    },
+    "manager_approval": {
+      "status": "pending",
+      "decided_at": null,
+      "comment": null
+    },
+    "overall_status": "pending_substitute",
+    "created_at": "1405-10-03T08:00:00"
+  },
+  {
+    "request_id": "REQ-2026-007",
+    "emp_id": 1052,
+    "start_date": "1405-10-18",
+    "end_date": "1405-10-19",
+    "requested_days": 2,
+    "reason": "استراحت",
+    "substitute_id": 1045,
+    "manager_id": 1008,
+    "escalated_from_manager_id": null,
+    "substitute_approval": {
+      "status": "approved",
+      "decided_at": "1405-10-03T09:10:00",
+      "comment": "مشکلی نیست"
+    },
+    "manager_approval": {
+      "status": "pending",
+      "decided_at": null,
+      "comment": null
+    },
+    "overall_status": "pending_manager",
+    "created_at": "1405-10-03T08:30:00"
+  },
+  {
+    "request_id": "REQ-2026-008",
+    "emp_id": 1061,
+    "start_date": "1405-10-25",
+    "end_date": "1405-10-26",
+    "requested_days": 2,
+    "reason": "امور بانکی",
+    "substitute_id": 1060,
+    "manager_id": 1009,
+    "escalated_from_manager_id": 1010,
+    "substitute_approval": {
+      "status": "approved",
+      "decided_at": "1405-10-03T09:40:00",
+      "comment": "تایید"
+    },
+    "manager_approval": {
+      "status": "pending",
+      "decided_at": null,
+      "comment": null
+    },
+    "overall_status": "pending_manager",
+    "created_at": "1405-10-03T09:20:00"
+  },
+  {
+    "request_id": "REQ-2026-009",
+    "emp_id": 1047,
+    "start_date": "1405-10-28",
+    "end_date": "1405-10-29",
+    "requested_days": 2,
+    "reason": "مشکل خانوادگی",
+    "substitute_id": 1043,
+    "manager_id": 1008,
+    "escalated_from_manager_id": null,
+    "substitute_approval": {
+      "status": "pending",
+      "decided_at": null,
+      "comment": null
+    },
+    "manager_approval": {
+      "status": "pending",
+      "decided_at": null,
+      "comment": null
+    },
+    "overall_status": "pending_substitute",
+    "created_at": "1405-10-03T10:00:00"
+  },
+  {
+    "request_id": "REQ-2026-010",
+    "emp_id": 1049,
+    "start_date": "1405-09-10",
+    "end_date": "1405-09-11",
+    "requested_days": 2,
+    "reason": "سرماخوردگی شدید",
+    "substitute_id": 1006,
+    "manager_id": 1008,
+    "escalated_from_manager_id": null,
+    "substitute_approval": {
+      "status": "approved",
+      "decided_at": "1405-09-10T07:30:00",
+      "comment": "تایید شد"
+    },
+    "manager_approval": {
+      "status": "approved",
+      "decided_at": "1405-09-10T08:45:00",
+      "comment": "تایید شد، سلامت باشید"
+    },
+    "overall_status": "approved",
+    "created_at": "1405-09-10T07:30:00"
+  },
+  {
+    "request_id": "REQ-2026-011",
+    "emp_id": 1120,
+    "start_date": "1405-10-14",
+    "end_date": "1405-10-16",
+    "requested_days": 3,
+    "reason": "سفر",
+    "substitute_id": 1121,
+    "manager_id": 1016,
+    "escalated_from_manager_id": null,
+    "substitute_approval": {
+      "status": "rejected",
+      "decided_at": "1405-10-02T16:10:00",
+      "comment": "تداخل با تحویل سفارش مشتری"
+    },
+    "manager_approval": {
+      "status": "pending",
+      "decided_at": null,
+      "comment": null
+    },
+    "overall_status": "rejected_by_substitute",
+    "created_at": "1405-10-02T14:00:00"
+  },
+  {
+    "request_id": "REQ-2026-012",
+    "emp_id": 1250,
+    "start_date": "1405-10-11",
+    "end_date": "1405-10-12",
+    "requested_days": 2,
+    "reason": "امور شخصی",
+    "substitute_id": 1251,
+    "manager_id": 1018,
+    "escalated_from_manager_id": null,
+    "substitute_approval": {
+      "status": "approved",
+      "decided_at": "1405-10-01T14:00:00",
+      "comment": "هماهنگ است"
+    },
+    "manager_approval": {
+      "status": "rejected",
+      "decided_at": "1405-10-01T17:00:00",
+      "comment": "بستن حساب‌های ماهانه"
+    },
+    "overall_status": "rejected_by_manager",
+    "created_at": "1405-10-01T13:00:00"
+  },
+  {
+    "request_id": "REQ-2026-013",
+    "emp_id": 1042,
+    "start_date": "1405-09-20",
+    "end_date": "1405-09-21",
+    "requested_days": 2,
+    "reason": "امور اداری",
+    "substitute_id": 1043,
+    "manager_id": 1008,
+    "escalated_from_manager_id": null,
+    "substitute_approval": {
+      "status": "approved",
+      "decided_at": "1405-09-15T10:00:00",
+      "comment": "تایید"
+    },
+    "manager_approval": {
+      "status": "pending",
+      "decided_at": null,
+      "comment": null
+    },
+    "overall_status": "cancelled",
+    "created_at": "1405-09-15T09:00:00"
+  },
+  {
+    "request_id": "REQ-2026-014",
+    "emp_id": 1070,
+    "start_date": "1405-11-05",
+    "end_date": "1405-11-14",
+    "requested_days": 10,
+    "reason": "سفر زیارتی",
+    "substitute_id": 1071,
+    "manager_id": 1013,
+    "escalated_from_manager_id": null,
+    "substitute_approval": {
+      "status": "approved",
+      "decided_at": "1405-10-02T11:30:00",
+      "comment": "موردی نیست"
+    },
+    "manager_approval": {
+      "status": "approved",
+      "decided_at": "1405-10-02T15:00:00",
+      "comment": "تایید"
+    },
+    "overall_status": "approved",
+    "created_at": "1405-10-02T10:00:00"
+  },
+  {
+    "request_id": "REQ-2026-015",
+    "emp_id": 1080,
+    "start_date": "1405-10-04",
+    "end_date": "1405-10-04",
+    "requested_days": 1,
+    "reason": "دندانپزشکی اورژانسی",
+    "substitute_id": 1002,
+    "manager_id": 1011,
+    "escalated_from_manager_id": null,
+    "substitute_approval": {
+      "status": "approved",
+      "decided_at": "1405-10-03T11:00:00",
+      "comment": "تایید شد"
+    },
+    "manager_approval": {
+      "status": "pending",
+      "decided_at": null,
+      "comment": null
+    },
+    "overall_status": "pending_manager",
+    "created_at": "1405-10-03T11:00:00"
+  },
+  {
+    "request_id": "REQ-2026-016",
+    "emp_id": 1405,
+    "start_date": "1405-10-06",
+    "end_date": "1405-10-07",
+    "requested_days": 2,
+    "reason": "امور بانکی",
+    "substitute_id": 1153,
+    "manager_id": 1017,
+    "escalated_from_manager_id": null,
+    "substitute_approval": {
+      "status": "approved",
+      "decided_at": "1405-10-06T09:30:00",
+      "comment": "هماهنگ شد"
+    },
+    "manager_approval": {
+      "status": "approved",
+      "decided_at": "1405-10-06T13:00:00",
+      "comment": "تایید شد"
+    },
+    "overall_status": "approved",
+    "created_at": "1405-10-06T08:00:00"
+  },
+  {
+    "request_id": "REQ-2026-017",
+    "emp_id": 1424,
+    "start_date": "1405-07-12",
+    "end_date": "1405-07-12",
+    "requested_days": 1,
+    "reason": "امور شخصی",
+    "substitute_id": 1142,
+    "manager_id": 1018,
+    "escalated_from_manager_id": null,
+    "substitute_approval": {
+      "status": "pending",
+      "decided_at": null,
+      "comment": null
+    },
+    "manager_approval": {
+      "status": "pending",
+      "decided_at": null,
+      "comment": null
+    },
+    "overall_status": "pending_substitute",
+    "created_at": "1405-07-12T08:00:00"
+  },
+  {
+    "request_id": "REQ-2026-018",
+    "emp_id": 1190,
+    "start_date": "1405-11-03",
+    "end_date": "1405-11-04",
+    "requested_days": 2,
+    "reason": "اسباب‌کشی",
+    "substitute_id": 1478,
+    "manager_id": 1018,
+    "escalated_from_manager_id": null,
+    "substitute_approval": {
+      "status": "pending",
+      "decided_at": null,
+      "comment": null
+    },
+    "manager_approval": {
+      "status": "pending",
+      "decided_at": null,
+      "comment": null
+    },
+    "overall_status": "pending_substitute",
+    "created_at": "1405-11-03T08:00:00"
+  },
+  {
+    "request_id": "REQ-2026-019",
+    "emp_id": 1302,
+    "start_date": "1405-07-12",
+    "end_date": "1405-07-13",
+    "requested_days": 2,
+    "reason": "بستری سرپایی",
+    "substitute_id": 1002,
+    "manager_id": 1016,
+    "escalated_from_manager_id": null,
+    "substitute_approval": {
+      "status": "approved",
+      "decided_at": "1405-07-12T08:00:00",
+      "comment": "تایید شد"
+    },
+    "manager_approval": {
+      "status": "pending",
+      "decided_at": null,
+      "comment": null
+    },
+    "overall_status": "pending_manager",
+    "created_at": "1405-07-12T08:00:00"
+  },
+  {
+    "request_id": "REQ-2026-020",
+    "emp_id": 1181,
+    "start_date": "1405-10-14",
+    "end_date": "1405-10-14",
+    "requested_days": 1,
+    "reason": "کار اداری",
+    "substitute_id": 1355,
+    "manager_id": 1010,
+    "escalated_from_manager_id": null,
+    "substitute_approval": {
+      "status": "approved",
+      "decided_at": "1405-10-14T09:30:00",
+      "comment": "هماهنگ شد"
+    },
+    "manager_approval": {
+      "status": "pending",
+      "decided_at": null,
+      "comment": null
+    },
+    "overall_status": "pending_manager",
+    "created_at": "1405-10-14T08:00:00"
+  },
+  {
+    "request_id": "REQ-2026-021",
+    "emp_id": 1492,
+    "start_date": "1405-11-03",
+    "end_date": "1405-11-03",
+    "requested_days": 1,
+    "reason": "بستری سرپایی",
+    "substitute_id": 1006,
+    "manager_id": 1008,
+    "escalated_from_manager_id": null,
+    "substitute_approval": {
+      "status": "approved",
+      "decided_at": "1405-11-03T08:00:00",
+      "comment": "تایید شد"
+    },
+    "manager_approval": {
+      "status": "approved",
+      "decided_at": "1405-11-03T13:00:00",
+      "comment": "تایید شد"
+    },
+    "overall_status": "approved",
+    "created_at": "1405-11-03T08:00:00"
+  },
+  {
+    "request_id": "REQ-2026-022",
+    "emp_id": 1399,
+    "start_date": "1405-12-05",
+    "end_date": "1405-12-05",
+    "requested_days": 1,
+    "reason": "سفر خانوادگی",
+    "substitute_id": 1351,
+    "manager_id": 1012,
+    "escalated_from_manager_id": null,
+    "substitute_approval": {
+      "status": "pending",
+      "decided_at": null,
+      "comment": null
+    },
+    "manager_approval": {
+      "status": "pending",
+      "decided_at": null,
+      "comment": null
+    },
+    "overall_status": "pending_substitute",
+    "created_at": "1405-12-05T08:00:00"
+  },
+  {
+    "request_id": "REQ-2026-023",
+    "emp_id": 1473,
+    "start_date": "1405-09-24",
+    "end_date": "1405-09-24",
+    "requested_days": 1,
+    "reason": "مشکل خانوادگی",
+    "substitute_id": 1287,
+    "manager_id": 1014,
+    "escalated_from_manager_id": null,
+    "substitute_approval": {
+      "status": "pending",
+      "decided_at": null,
+      "comment": null
+    },
+    "manager_approval": {
+      "status": "pending",
+      "decided_at": null,
+      "comment": null
+    },
+    "overall_status": "pending_substitute",
+    "created_at": "1405-09-24T08:00:00"
+  },
+  {
+    "request_id": "REQ-2026-024",
+    "emp_id": 1305,
+    "start_date": "1405-10-10",
+    "end_date": "1405-10-11",
+    "requested_days": 2,
+    "reason": "استراحت",
+    "substitute_id": 1353,
+    "manager_id": 1014,
+    "escalated_from_manager_id": null,
+    "substitute_approval": {
+      "status": "approved",
+      "decided_at": "1405-10-10T09:30:00",
+      "comment": "هماهنگ شد"
+    },
+    "manager_approval": {
+      "status": "approved",
+      "decided_at": "1405-10-10T13:00:00",
+      "comment": "تایید شد"
+    },
+    "overall_status": "approved",
+    "created_at": "1405-10-10T08:00:00"
+  },
+  {
+    "request_id": "REQ-2026-025",
+    "emp_id": 1156,
+    "start_date": "1405-09-05",
+    "end_date": "1405-09-08",
+    "requested_days": 4,
+    "reason": "بستری سرپایی",
+    "substitute_id": 1006,
+    "manager_id": 1008,
+    "escalated_from_manager_id": null,
+    "substitute_approval": {
+      "status": "approved",
+      "decided_at": "1405-09-05T08:00:00",
+      "comment": "تایید شد"
+    },
+    "manager_approval": {
+      "status": "pending",
+      "decided_at": null,
+      "comment": null
+    },
+    "overall_status": "pending_manager",
+    "created_at": "1405-09-05T08:00:00"
+  },
+  {
+    "request_id": "REQ-2026-026",
+    "emp_id": 1405,
+    "start_date": "1405-07-12",
+    "end_date": "1405-07-13",
+    "requested_days": 2,
+    "reason": "سفر خانوادگی",
+    "substitute_id": 1243,
+    "manager_id": 1017,
+    "escalated_from_manager_id": null,
+    "substitute_approval": {
+      "status": "approved",
+      "decided_at": "1405-07-12T09:30:00",
+      "comment": "هماهنگ شد"
+    },
+    "manager_approval": {
+      "status": "pending",
+      "decided_at": null,
+      "comment": null
+    },
+    "overall_status": "pending_manager",
+    "created_at": "1405-07-12T08:00:00"
+  },
+  {
+    "request_id": "REQ-2026-027",
+    "emp_id": 1099,
+    "start_date": "1405-11-10",
+    "end_date": "1405-11-12",
+    "requested_days": 3,
+    "reason": "تکمیل پروژه شخصی",
+    "substitute_id": 1243,
+    "manager_id": 1012,
+    "escalated_from_manager_id": null,
+    "substitute_approval": {
+      "status": "rejected",
+      "decided_at": "1405-11-10T10:00:00",
+      "comment": "حجم کار واحد بالاست"
+    },
+    "manager_approval": {
+      "status": "pending",
+      "decided_at": null,
+      "comment": null
+    },
+    "overall_status": "rejected_by_substitute",
+    "created_at": "1405-11-10T08:00:00"
+  },
+  {
+    "request_id": "REQ-2026-028",
+    "emp_id": 1274,
+    "start_date": "1405-09-05",
+    "end_date": "1405-09-06",
+    "requested_days": 2,
+    "reason": "استراحت",
+    "substitute_id": 1442,
+    "manager_id": 1013,
+    "escalated_from_manager_id": null,
+    "substitute_approval": {
+      "status": "approved",
+      "decided_at": "1405-09-05T09:30:00",
+      "comment": "هماهنگ شد"
+    },
+    "manager_approval": {
+      "status": "pending",
+      "decided_at": null,
+      "comment": null
+    },
+    "overall_status": "cancelled",
+    "created_at": "1405-09-05T08:00:00"
+  },
+  {
+    "request_id": "REQ-2026-029",
+    "emp_id": 1292,
+    "start_date": "1405-09-05",
+    "end_date": "1405-09-08",
+    "requested_days": 4,
+    "reason": "امور شخصی",
+    "substitute_id": 1400,
+    "manager_id": 1018,
+    "escalated_from_manager_id": null,
+    "substitute_approval": {
+      "status": "approved",
+      "decided_at": "1405-09-05T09:30:00",
+      "comment": "هماهنگ شد"
+    },
+    "manager_approval": {
+      "status": "approved",
+      "decided_at": "1405-09-05T13:00:00",
+      "comment": "تایید شد"
+    },
+    "overall_status": "approved",
+    "created_at": "1405-09-05T08:00:00"
+  },
+  {
+    "request_id": "REQ-2026-030",
+    "emp_id": 1147,
+    "start_date": "1405-10-14",
+    "end_date": "1405-10-14",
+    "requested_days": 1,
+    "reason": "بستری سرپایی",
+    "substitute_id": 1003,
+    "manager_id": 1012,
+    "escalated_from_manager_id": null,
+    "substitute_approval": {
+      "status": "approved",
+      "decided_at": "1405-10-14T08:00:00",
+      "comment": "تایید شد"
+    },
+    "manager_approval": {
+      "status": "pending",
+      "decided_at": null,
+      "comment": null
+    },
+    "overall_status": "pending_manager",
+    "created_at": "1405-10-14T08:00:00"
+  },
+  {
+    "request_id": "REQ-2026-031",
+    "emp_id": 1312,
+    "start_date": "1405-11-03",
+    "end_date": "1405-11-03",
+    "requested_days": 1,
+    "reason": "امور شخصی",
+    "substitute_id": 1492,
+    "manager_id": 1008,
+    "escalated_from_manager_id": null,
+    "substitute_approval": {
+      "status": "approved",
+      "decided_at": "1405-11-03T09:30:00",
+      "comment": "هماهنگ شد"
+    },
+    "manager_approval": {
+      "status": "rejected",
+      "decided_at": "1405-11-03T14:00:00",
+      "comment": "نیاز به حضور در شیفت/پروژه"
+    },
+    "overall_status": "rejected_by_manager",
+    "created_at": "1405-11-03T08:00:00"
+  },
+  {
+    "request_id": "REQ-2026-032",
+    "emp_id": 1462,
+    "start_date": "1405-10-10",
+    "end_date": "1405-10-10",
+    "requested_days": 1,
+    "reason": "دندانپزشکی",
+    "substitute_id": 1006,
+    "manager_id": 1008,
+    "escalated_from_manager_id": null,
+    "substitute_approval": {
+      "status": "approved",
+      "decided_at": "1405-10-10T08:00:00",
+      "comment": "تایید شد"
+    },
+    "manager_approval": {
+      "status": "pending",
+      "decided_at": null,
+      "comment": null
+    },
+    "overall_status": "pending_manager",
+    "created_at": "1405-10-10T08:00:00"
+  },
+  {
+    "request_id": "REQ-2026-033",
+    "emp_id": 1066,
+    "start_date": "1405-09-05",
+    "end_date": "1405-09-05",
+    "requested_days": 1,
+    "reason": "سفر اضطراری",
+    "substitute_id": 1282,
+    "manager_id": 1008,
+    "escalated_from_manager_id": null,
+    "substitute_approval": {
+      "status": "approved",
+      "decided_at": "1405-09-05T09:30:00",
+      "comment": "هماهنگ شد"
+    },
+    "manager_approval": {
+      "status": "rejected",
+      "decided_at": "1405-09-05T14:00:00",
+      "comment": "نیاز به حضور در شیفت/پروژه"
+    },
+    "overall_status": "rejected_by_manager",
+    "created_at": "1405-09-05T08:00:00"
+  },
+  {
+    "request_id": "REQ-2026-034",
+    "emp_id": 1386,
+    "start_date": "1405-09-05",
+    "end_date": "1405-09-05",
+    "requested_days": 1,
+    "reason": "کار اداری",
+    "substitute_id": 1212,
+    "manager_id": 1016,
+    "escalated_from_manager_id": null,
+    "substitute_approval": {
+      "status": "rejected",
+      "decided_at": "1405-09-05T10:00:00",
+      "comment": "حجم کار واحد بالاست"
+    },
+    "manager_approval": {
+      "status": "pending",
+      "decided_at": null,
+      "comment": null
+    },
+    "overall_status": "rejected_by_substitute",
+    "created_at": "1405-09-05T08:00:00"
+  },
+  {
+    "request_id": "REQ-2026-035",
+    "emp_id": 1074,
+    "start_date": "1405-10-06",
+    "end_date": "1405-10-07",
+    "requested_days": 2,
+    "reason": "امور شخصی طولانی",
+    "substitute_id": 1152,
+    "manager_id": 1011,
+    "escalated_from_manager_id": null,
+    "substitute_approval": {
+      "status": "pending",
+      "decided_at": null,
+      "comment": null
+    },
+    "manager_approval": {
+      "status": "pending",
+      "decided_at": null,
+      "comment": null
+    },
+    "overall_status": "pending_substitute",
+    "created_at": "1405-10-06T08:00:00"
+  },
+  {
+    "request_id": "REQ-2026-036",
+    "emp_id": 1365,
+    "start_date": "1405-10-21",
+    "end_date": "1405-10-21",
+    "requested_days": 1,
+    "reason": "مراسم عروسی",
+    "substitute_id": 1125,
+    "manager_id": 1019,
+    "escalated_from_manager_id": null,
+    "substitute_approval": {
+      "status": "approved",
+      "decided_at": "1405-10-21T09:30:00",
+      "comment": "هماهنگ شد"
+    },
+    "manager_approval": {
+      "status": "approved",
+      "decided_at": "1405-10-21T13:00:00",
+      "comment": "تایید شد"
+    },
+    "overall_status": "approved",
+    "created_at": "1405-10-21T08:00:00"
+  },
+  {
+    "request_id": "REQ-2026-037",
+    "emp_id": 1355,
+    "start_date": "1405-11-10",
+    "end_date": "1405-11-13",
+    "requested_days": 4,
+    "reason": "امور بانکی",
+    "substitute_id": 1211,
+    "manager_id": 1015,
+    "escalated_from_manager_id": null,
+    "substitute_approval": {
+      "status": "approved",
+      "decided_at": "1405-11-10T09:30:00",
+      "comment": "هماهنگ شد"
+    },
+    "manager_approval": {
+      "status": "rejected",
+      "decided_at": "1405-11-10T14:00:00",
+      "comment": "نیاز به حضور در شیفت/پروژه"
+    },
+    "overall_status": "rejected_by_manager",
+    "created_at": "1405-11-10T08:00:00"
+  },
+  {
+    "request_id": "REQ-2026-038",
+    "emp_id": 1464,
+    "start_date": "1405-10-14",
+    "end_date": "1405-10-16",
+    "requested_days": 3,
+    "reason": "بستری سرپایی",
+    "substitute_id": 1002,
+    "manager_id": 1016,
+    "escalated_from_manager_id": null,
+    "substitute_approval": {
+      "status": "approved",
+      "decided_at": "1405-10-14T08:00:00",
+      "comment": "تایید شد"
+    },
+    "manager_approval": {
+      "status": "rejected",
+      "decided_at": "1405-10-14T14:00:00",
+      "comment": "نیاز به حضور در شیفت/پروژه"
+    },
+    "overall_status": "rejected_by_manager",
+    "created_at": "1405-10-14T08:00:00"
+  },
+  {
+    "request_id": "REQ-2026-039",
+    "emp_id": 1304,
+    "start_date": "1405-08-18",
+    "end_date": "1405-08-20",
+    "requested_days": 3,
+    "reason": "سفر خانوادگی",
+    "substitute_id": 1172,
+    "manager_id": 1013,
+    "escalated_from_manager_id": null,
+    "substitute_approval": {
+      "status": "approved",
+      "decided_at": "1405-08-18T09:30:00",
+      "comment": "هماهنگ شد"
+    },
+    "manager_approval": {
+      "status": "pending",
+      "decided_at": null,
+      "comment": null
+    },
+    "overall_status": "cancelled",
+    "created_at": "1405-08-18T08:00:00"
+  },
+  {
+    "request_id": "REQ-2026-040",
+    "emp_id": 1357,
+    "start_date": "1405-07-12",
+    "end_date": "1405-07-12",
+    "requested_days": 1,
+    "reason": "سفر خانوادگی",
+    "substitute_id": 1249,
+    "manager_id": 1012,
+    "escalated_from_manager_id": null,
+    "substitute_approval": {
+      "status": "pending",
+      "decided_at": null,
+      "comment": null
+    },
+    "manager_approval": {
+      "status": "pending",
+      "decided_at": null,
+      "comment": null
+    },
+    "overall_status": "pending_substitute",
+    "created_at": "1405-07-12T08:00:00"
+  },
+  {
+    "request_id": "REQ-2026-041",
+    "emp_id": 1100,
+    "start_date": "1405-08-18",
+    "end_date": "1405-08-19",
+    "requested_days": 2,
+    "reason": "دندانپزشکی",
+    "substitute_id": 1004,
+    "manager_id": 1013,
+    "escalated_from_manager_id": null,
+    "substitute_approval": {
+      "status": "approved",
+      "decided_at": "1405-08-18T08:00:00",
+      "comment": "تایید شد"
+    },
+    "manager_approval": {
+      "status": "pending",
+      "decided_at": null,
+      "comment": null
+    },
+    "overall_status": "pending_manager",
+    "created_at": "1405-08-18T08:00:00"
+  },
+  {
+    "request_id": "REQ-2026-042",
+    "emp_id": 1136,
+    "start_date": "1405-10-21",
+    "end_date": "1405-10-24",
+    "requested_days": 3,
+    "reason": "امور بانکی",
+    "substitute_id": 1454,
+    "manager_id": 1001,
+    "escalated_from_manager_id": 1013,
+    "substitute_approval": {
+      "status": "approved",
+      "decided_at": "1405-10-21T09:30:00",
+      "comment": "هماهنگ شد"
+    },
+    "manager_approval": {
+      "status": "approved",
+      "decided_at": "1405-10-21T13:00:00",
+      "comment": "تایید شد"
+    },
+    "overall_status": "approved",
+    "created_at": "1405-10-21T08:00:00"
+  },
+  {
+    "request_id": "REQ-2026-043",
+    "emp_id": 1293,
+    "start_date": "1405-10-21",
+    "end_date": "1405-10-21",
+    "requested_days": 1,
+    "reason": "امور شخصی",
+    "substitute_id": 1347,
+    "manager_id": 1014,
+    "escalated_from_manager_id": null,
+    "substitute_approval": {
+      "status": "approved",
+      "decided_at": "1405-10-21T09:30:00",
+      "comment": "هماهنگ شد"
+    },
+    "manager_approval": {
+      "status": "approved",
+      "decided_at": "1405-10-21T13:00:00",
+      "comment": "تایید شد"
+    },
+    "overall_status": "approved",
+    "created_at": "1405-10-21T08:00:00"
+  },
+  {
+    "request_id": "REQ-2026-044",
+    "emp_id": 1244,
+    "start_date": "1405-09-24",
+    "end_date": "1405-09-27",
+    "requested_days": 4,
+    "reason": "مراسم عروسی",
+    "substitute_id": 1154,
+    "manager_id": 1013,
+    "escalated_from_manager_id": null,
+    "substitute_approval": {
+      "status": "approved",
+      "decided_at": "1405-09-24T09:30:00",
+      "comment": "هماهنگ شد"
+    },
+    "manager_approval": {
+      "status": "pending",
+      "decided_at": null,
+      "comment": null
+    },
+    "overall_status": "pending_manager",
+    "created_at": "1405-09-24T08:00:00"
+  },
+  {
+    "request_id": "REQ-2026-045",
+    "emp_id": 1309,
+    "start_date": "1405-08-18",
+    "end_date": "1405-08-21",
+    "requested_days": 4,
+    "reason": "مراقبت پزشکی",
+    "substitute_id": 1003,
+    "manager_id": 1012,
+    "escalated_from_manager_id": 1017,
+    "substitute_approval": {
+      "status": "approved",
+      "decided_at": "1405-08-18T08:00:00",
+      "comment": "تایید شد"
+    },
+    "manager_approval": {
+      "status": "approved",
+      "decided_at": "1405-08-18T13:00:00",
+      "comment": "تایید شد"
+    },
+    "overall_status": "approved",
+    "created_at": "1405-08-18T08:00:00"
+  },
+  {
+    "request_id": "REQ-2026-046",
+    "emp_id": 1350,
+    "start_date": "1405-09-24",
+    "end_date": "1405-09-25",
+    "requested_days": 2,
+    "reason": "مشکل خانوادگی",
+    "substitute_id": 1074,
+    "manager_id": 1011,
+    "escalated_from_manager_id": null,
+    "substitute_approval": {
+      "status": "rejected",
+      "decided_at": "1405-09-24T10:00:00",
+      "comment": "حجم کار واحد بالاست"
+    },
+    "manager_approval": {
+      "status": "pending",
+      "decided_at": null,
+      "comment": null
+    },
+    "overall_status": "rejected_by_substitute",
+    "created_at": "1405-09-24T08:00:00"
+  },
+  {
+    "request_id": "REQ-2026-047",
+    "emp_id": 1319,
+    "start_date": "1405-07-12",
+    "end_date": "1405-07-13",
+    "requested_days": 2,
+    "reason": "بستری سرپایی",
+    "substitute_id": 1007,
+    "manager_id": 1009,
+    "escalated_from_manager_id": null,
+    "substitute_approval": {
+      "status": "approved",
+      "decided_at": "1405-07-12T08:00:00",
+      "comment": "تایید شد"
+    },
+    "manager_approval": {
+      "status": "approved",
+      "decided_at": "1405-07-12T13:00:00",
+      "comment": "تایید شد"
+    },
+    "overall_status": "approved",
+    "created_at": "1405-07-12T08:00:00"
+  },
+  {
+    "request_id": "REQ-2026-048",
+    "emp_id": 1206,
+    "start_date": "1405-12-05",
+    "end_date": "1405-12-08",
+    "requested_days": 4,
+    "reason": "مراسم عروسی",
+    "substitute_id": 1422,
+    "manager_id": 1011,
+    "escalated_from_manager_id": null,
+    "substitute_approval": {
+      "status": "pending",
+      "decided_at": null,
+      "comment": null
+    },
+    "manager_approval": {
+      "status": "pending",
+      "decided_at": null,
+      "comment": null
+    },
+    "overall_status": "pending_substitute",
+    "created_at": "1405-12-05T08:00:00"
+  },
+  {
+    "request_id": "REQ-2026-049",
+    "emp_id": 1222,
+    "start_date": "1405-11-10",
+    "end_date": "1405-11-10",
+    "requested_days": 1,
+    "reason": "سفر اضطراری",
+    "substitute_id": 1240,
+    "manager_id": 1008,
+    "escalated_from_manager_id": 1020,
+    "substitute_approval": {
+      "status": "approved",
+      "decided_at": "1405-11-10T09:30:00",
+      "comment": "هماهنگ شد"
+    },
+    "manager_approval": {
+      "status": "approved",
+      "decided_at": "1405-11-10T13:00:00",
+      "comment": "تایید شد"
+    },
+    "overall_status": "approved",
+    "created_at": "1405-11-10T08:00:00"
+  },
+  {
+    "request_id": "REQ-2026-050",
+    "emp_id": 1317,
+    "start_date": "1405-11-03",
+    "end_date": "1405-11-04",
+    "requested_days": 2,
+    "reason": "امور شخصی طولانی",
+    "substitute_id": 1461,
+    "manager_id": 1019,
+    "escalated_from_manager_id": null,
+    "substitute_approval": {
+      "status": "approved",
+      "decided_at": "1405-11-03T09:30:00",
+      "comment": "هماهنگ شد"
+    },
+    "manager_approval": {
+      "status": "rejected",
+      "decided_at": "1405-11-03T14:00:00",
+      "comment": "نیاز به حضور در شیفت/پروژه"
+    },
+    "overall_status": "rejected_by_manager",
+    "created_at": "1405-11-03T08:00:00"
+  },
+  {
+    "request_id": "REQ-2026-051",
+    "emp_id": 1107,
+    "start_date": "1405-08-18",
+    "end_date": "1405-08-19",
+    "requested_days": 2,
+    "reason": "اسباب‌کشی",
+    "substitute_id": 1209,
+    "manager_id": 1014,
+    "escalated_from_manager_id": null,
+    "substitute_approval": {
+      "status": "approved",
+      "decided_at": "1405-08-18T09:30:00",
+      "comment": "هماهنگ شد"
+    },
+    "manager_approval": {
+      "status": "approved",
+      "decided_at": "1405-08-18T13:00:00",
+      "comment": "تایید شد"
+    },
+    "overall_status": "approved",
+    "created_at": "1405-08-18T08:00:00"
+  },
+  {
+    "request_id": "REQ-2026-052",
+    "emp_id": 1366,
+    "start_date": "1405-07-12",
+    "end_date": "1405-07-12",
+    "requested_days": 1,
+    "reason": "اسباب‌کشی",
+    "substitute_id": 1258,
+    "manager_id": 1020,
+    "escalated_from_manager_id": null,
+    "substitute_approval": {
+      "status": "approved",
+      "decided_at": "1405-07-12T09:30:00",
+      "comment": "هماهنگ شد"
+    },
+    "manager_approval": {
+      "status": "pending",
+      "decided_at": null,
+      "comment": null
+    },
+    "overall_status": "cancelled",
+    "created_at": "1405-07-12T08:00:00"
+  },
+  {
+    "request_id": "REQ-2026-053",
+    "emp_id": 1363,
+    "start_date": "1405-10-06",
+    "end_date": "1405-10-07",
+    "requested_days": 2,
+    "reason": "کار اداری",
+    "substitute_id": 1483,
+    "manager_id": 1012,
+    "escalated_from_manager_id": null,
+    "substitute_approval": {
+      "status": "pending",
+      "decided_at": null,
+      "comment": null
+    },
+    "manager_approval": {
+      "status": "pending",
+      "decided_at": null,
+      "comment": null
+    },
+    "overall_status": "pending_substitute",
+    "created_at": "1405-10-06T08:00:00"
+  },
+  {
+    "request_id": "REQ-2026-054",
+    "emp_id": 1206,
+    "start_date": "1405-11-21",
+    "end_date": "1405-11-23",
+    "requested_days": 2,
+    "reason": "مرخصی پایان سال",
+    "substitute_id": 1368,
+    "manager_id": 1011,
+    "escalated_from_manager_id": null,
+    "substitute_approval": {
+      "status": "approved",
+      "decided_at": "1405-11-21T09:30:00",
+      "comment": "هماهنگ شد"
+    },
+    "manager_approval": {
+      "status": "pending",
+      "decided_at": null,
+      "comment": null
+    },
+    "overall_status": "pending_manager",
+    "created_at": "1405-11-21T08:00:00"
+  },
+  {
+    "request_id": "REQ-2026-055",
+    "emp_id": 1103,
+    "start_date": "1405-11-10",
+    "end_date": "1405-11-10",
+    "requested_days": 1,
+    "reason": "امور شخصی",
+    "substitute_id": 1073,
+    "manager_id": 1015,
+    "escalated_from_manager_id": null,
+    "substitute_approval": {
+      "status": "approved",
+      "decided_at": "1405-11-10T09:30:00",
+      "comment": "هماهنگ شد"
+    },
+    "manager_approval": {
+      "status": "rejected",
+      "decided_at": "1405-11-10T14:00:00",
+      "comment": "نیاز به حضور در شیفت/پروژه"
+    },
+    "overall_status": "rejected_by_manager",
+    "created_at": "1405-11-10T08:00:00"
+  },
+  {
+    "request_id": "REQ-2026-056",
+    "emp_id": 1180,
+    "start_date": "1405-10-10",
+    "end_date": "1405-10-10",
+    "requested_days": 1,
+    "reason": "امور بانکی",
+    "substitute_id": 1474,
+    "manager_id": 1020,
+    "escalated_from_manager_id": null,
+    "substitute_approval": {
+      "status": "approved",
+      "decided_at": "1405-10-10T09:30:00",
+      "comment": "هماهنگ شد"
+    },
+    "manager_approval": {
+      "status": "pending",
+      "decided_at": null,
+      "comment": null
+    },
+    "overall_status": "pending_manager",
+    "created_at": "1405-10-10T08:00:00"
+  },
+  {
+    "request_id": "REQ-2026-057",
+    "emp_id": 1297,
+    "start_date": "1405-11-21",
+    "end_date": "1405-11-21",
+    "requested_days": 1,
+    "reason": "استراحت",
+    "substitute_id": 1309,
+    "manager_id": 1017,
+    "escalated_from_manager_id": null,
+    "substitute_approval": {
+      "status": "approved",
+      "decided_at": "1405-11-21T09:30:00",
+      "comment": "هماهنگ شد"
+    },
+    "manager_approval": {
+      "status": "approved",
+      "decided_at": "1405-11-21T13:00:00",
+      "comment": "تایید شد"
+    },
+    "overall_status": "approved",
+    "created_at": "1405-11-21T08:00:00"
+  },
+  {
+    "request_id": "REQ-2026-058",
+    "emp_id": 1137,
+    "start_date": "1405-08-18",
+    "end_date": "1405-08-19",
+    "requested_days": 2,
+    "reason": "استراحت",
+    "substitute_id": 1269,
+    "manager_id": 1014,
+    "escalated_from_manager_id": null,
+    "substitute_approval": {
+      "status": "pending",
+      "decided_at": null,
+      "comment": null
+    },
+    "manager_approval": {
+      "status": "pending",
+      "decided_at": null,
+      "comment": null
+    },
+    "overall_status": "pending_substitute",
+    "created_at": "1405-08-18T08:00:00"
+  },
+  {
+    "request_id": "REQ-2026-059",
+    "emp_id": 1384,
+    "start_date": "1405-09-24",
+    "end_date": "1405-09-26",
+    "requested_days": 3,
+    "reason": "مراقبت پزشکی",
+    "substitute_id": 1006,
+    "manager_id": 1020,
+    "escalated_from_manager_id": null,
+    "substitute_approval": {
+      "status": "approved",
+      "decided_at": "1405-09-24T08:00:00",
+      "comment": "تایید شد"
+    },
+    "manager_approval": {
+      "status": "pending",
+      "decided_at": null,
+      "comment": null
+    },
+    "overall_status": "pending_manager",
+    "created_at": "1405-09-24T08:00:00"
+  },
+  {
+    "request_id": "REQ-2026-060",
+    "emp_id": 1092,
+    "start_date": "1405-10-06",
+    "end_date": "1405-10-06",
+    "requested_days": 1,
+    "reason": "سفر خانوادگی",
+    "substitute_id": 1134,
+    "manager_id": 1011,
+    "escalated_from_manager_id": null,
+    "substitute_approval": {
+      "status": "approved",
+      "decided_at": "1405-10-06T09:30:00",
+      "comment": "هماهنگ شد"
+    },
+    "manager_approval": {
+      "status": "pending",
+      "decided_at": null,
+      "comment": null
+    },
+    "overall_status": "pending_manager",
+    "created_at": "1405-10-06T08:00:00"
+  }
+]

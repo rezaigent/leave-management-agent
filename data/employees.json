@@ -1,0 +1,5002 @@
+{
+  "1001": {
+    "emp_id": 1001,
+    "full_name": "مهدی نادری",
+    "department": "مدیریت عامل",
+    "role": "ceo",
+    "manager_id": null,
+    "leave_balance_days": 22,
+    "employment_status": "active",
+    "hire_date": "1398-01-15"
+  },
+  "1002": {
+    "emp_id": 1002,
+    "full_name": "محمد حسینی",
+    "department": "فروش",
+    "role": "employee",
+    "manager_id": 1011,
+    "leave_balance_days": 16,
+    "employment_status": "active",
+    "hire_date": "1403-01-18"
+  },
+  "1003": {
+    "emp_id": 1003,
+    "full_name": "نازنین نادری",
+    "department": "خرید",
+    "role": "employee",
+    "manager_id": 1012,
+    "leave_balance_days": 18,
+    "employment_status": "active",
+    "hire_date": "1401-01-25"
+  },
+  "1004": {
+    "emp_id": 1004,
+    "full_name": "شادی احمدی",
+    "department": "مالی",
+    "role": "employee",
+    "manager_id": 1013,
+    "leave_balance_days": 6,
+    "employment_status": "active",
+    "hire_date": "1401-02-03"
+  },
+  "1005": {
+    "emp_id": 1005,
+    "full_name": "سعید نوری",
+    "department": "منابع انسانی",
+    "role": "employee",
+    "manager_id": 1019,
+    "leave_balance_days": 19,
+    "employment_status": "active",
+    "hire_date": "1401-01-24"
+  },
+  "1006": {
+    "emp_id": 1006,
+    "full_name": "نازنین کریمی",
+    "department": "آی تی",
+    "role": "employee",
+    "manager_id": 1020,
+    "leave_balance_days": 12,
+    "employment_status": "active",
+    "hire_date": "1399-09-10"
+  },
+  "1007": {
+    "emp_id": 1007,
+    "full_name": "ترانه حیدری",
+    "department": "تولید",
+    "role": "employee",
+    "manager_id": 1015,
+    "leave_balance_days": 18,
+    "employment_status": "active",
+    "hire_date": "1400-12-03"
+  },
+  "1008": {
+    "emp_id": 1008,
+    "full_name": "امیرحسین کریمی",
+    "department": "آی تی",
+    "role": "manager",
+    "manager_id": 1001,
+    "leave_balance_days": 20,
+    "employment_status": "active",
+    "hire_date": "1399-05-01"
+  },
+  "1009": {
+    "emp_id": 1009,
+    "full_name": "بهرام شفیعی",
+    "department": "تولید",
+    "role": "manager",
+    "manager_id": 1001,
+    "leave_balance_days": 11,
+    "employment_status": "active",
+    "hire_date": "1399-05-01"
+  },
+  "1010": {
+    "emp_id": 1010,
+    "full_name": "الهام موسوی",
+    "department": "تولید",
+    "role": "supervisor",
+    "manager_id": 1009,
+    "leave_balance_days": 10,
+    "employment_status": "active",
+    "hire_date": "1400-02-10"
+  },
+  "1011": {
+    "emp_id": 1011,
+    "full_name": "فرهاد کبیری",
+    "department": "فروش",
+    "role": "manager",
+    "manager_id": 1001,
+    "leave_balance_days": 10,
+    "employment_status": "active",
+    "hire_date": "1399-05-01"
+  },
+  "1012": {
+    "emp_id": 1012,
+    "full_name": "مسعود زارع",
+    "department": "خرید",
+    "role": "manager",
+    "manager_id": 1001,
+    "leave_balance_days": 14,
+    "employment_status": "active",
+    "hire_date": "1399-05-01"
+  },
+  "1013": {
+    "emp_id": 1013,
+    "full_name": "پریسا سلیمانی",
+    "department": "مالی",
+    "role": "manager",
+    "manager_id": 1001,
+    "leave_balance_days": 13,
+    "employment_status": "active",
+    "hire_date": "1399-05-01"
+  },
+  "1014": {
+    "emp_id": 1014,
+    "full_name": "سمیرا طاهری",
+    "department": "منابع انسانی",
+    "role": "manager",
+    "manager_id": 1001,
+    "leave_balance_days": 13,
+    "employment_status": "active",
+    "hire_date": "1399-05-01"
+  },
+  "1015": {
+    "emp_id": 1015,
+    "full_name": "حسین باقری",
+    "department": "تولید",
+    "role": "supervisor",
+    "manager_id": 1009,
+    "leave_balance_days": 9,
+    "employment_status": "active",
+    "hire_date": "1400-02-10"
+  },
+  "1016": {
+    "emp_id": 1016,
+    "full_name": "آرش جعفری",
+    "department": "فروش",
+    "role": "supervisor",
+    "manager_id": 1011,
+    "leave_balance_days": 18,
+    "employment_status": "active",
+    "hire_date": "1400-02-10"
+  },
+  "1017": {
+    "emp_id": 1017,
+    "full_name": "جواد قاسمی",
+    "department": "خرید",
+    "role": "supervisor",
+    "manager_id": 1012,
+    "leave_balance_days": 16,
+    "employment_status": "active",
+    "hire_date": "1400-02-10"
+  },
+  "1018": {
+    "emp_id": 1018,
+    "full_name": "مهسا امینی",
+    "department": "مالی",
+    "role": "supervisor",
+    "manager_id": 1013,
+    "leave_balance_days": 9,
+    "employment_status": "active",
+    "hire_date": "1400-02-10"
+  },
+  "1019": {
+    "emp_id": 1019,
+    "full_name": "زهرا مرادی",
+    "department": "منابع انسانی",
+    "role": "supervisor",
+    "manager_id": 1014,
+    "leave_balance_days": 17,
+    "employment_status": "active",
+    "hire_date": "1400-02-10"
+  },
+  "1020": {
+    "emp_id": 1020,
+    "full_name": "سینا اکبری",
+    "department": "آی تی",
+    "role": "supervisor",
+    "manager_id": 1008,
+    "leave_balance_days": 14,
+    "employment_status": "active",
+    "hire_date": "1400-02-10"
+  },
+  "1021": {
+    "emp_id": 1021,
+    "full_name": "بهرام بهرامی",
+    "department": "خرید",
+    "role": "employee",
+    "manager_id": 1012,
+    "leave_balance_days": 2,
+    "employment_status": "active",
+    "hire_date": "1400-02-13"
+  },
+  "1022": {
+    "emp_id": 1022,
+    "full_name": "مهسا عزیزی",
+    "department": "مالی",
+    "role": "employee",
+    "manager_id": 1018,
+    "leave_balance_days": 5,
+    "employment_status": "active",
+    "hire_date": "1401-06-07"
+  },
+  "1023": {
+    "emp_id": 1023,
+    "full_name": "مهدی مرادی",
+    "department": "منابع انسانی",
+    "role": "employee",
+    "manager_id": 1019,
+    "leave_balance_days": 17,
+    "employment_status": "active",
+    "hire_date": "1404-04-06"
+  },
+  "1024": {
+    "emp_id": 1024,
+    "full_name": "فاطمه موسوی",
+    "department": "آی تی",
+    "role": "employee",
+    "manager_id": 1020,
+    "leave_balance_days": 20,
+    "employment_status": "active",
+    "hire_date": "1404-09-08"
+  },
+  "1025": {
+    "emp_id": 1025,
+    "full_name": "سارا نجفی",
+    "department": "تولید",
+    "role": "employee",
+    "manager_id": 1015,
+    "leave_balance_days": 1,
+    "employment_status": "active",
+    "hire_date": "1400-01-26"
+  },
+  "1026": {
+    "emp_id": 1026,
+    "full_name": "الهام موسوی",
+    "department": "فروش",
+    "role": "employee",
+    "manager_id": 1016,
+    "leave_balance_days": 18,
+    "employment_status": "active",
+    "hire_date": "1404-06-07"
+  },
+  "1027": {
+    "emp_id": 1027,
+    "full_name": "الهام حیدری",
+    "department": "خرید",
+    "role": "employee",
+    "manager_id": 1017,
+    "leave_balance_days": 14,
+    "employment_status": "active",
+    "hire_date": "1400-05-05"
+  },
+  "1028": {
+    "emp_id": 1028,
+    "full_name": "یلدا طاهری",
+    "department": "مالی",
+    "role": "employee",
+    "manager_id": 1013,
+    "leave_balance_days": 18,
+    "employment_status": "active",
+    "hire_date": "1402-10-13"
+  },
+  "1029": {
+    "emp_id": 1029,
+    "full_name": "بهرام کاظمی",
+    "department": "منابع انسانی",
+    "role": "employee",
+    "manager_id": 1019,
+    "leave_balance_days": 2,
+    "employment_status": "active",
+    "hire_date": "1399-02-05"
+  },
+  "1030": {
+    "emp_id": 1030,
+    "full_name": "شادی مرادی",
+    "department": "آی تی",
+    "role": "employee",
+    "manager_id": 1008,
+    "leave_balance_days": 12,
+    "employment_status": "active",
+    "hire_date": "1403-08-17"
+  },
+  "1031": {
+    "emp_id": 1031,
+    "full_name": "یلدا ملکی",
+    "department": "تولید",
+    "role": "employee",
+    "manager_id": 1010,
+    "leave_balance_days": 21,
+    "employment_status": "active",
+    "hire_date": "1404-02-22"
+  },
+  "1032": {
+    "emp_id": 1032,
+    "full_name": "نرگس کریمی",
+    "department": "فروش",
+    "role": "employee",
+    "manager_id": 1016,
+    "leave_balance_days": 5,
+    "employment_status": "active",
+    "hire_date": "1402-01-24"
+  },
+  "1033": {
+    "emp_id": 1033,
+    "full_name": "آزاده بهرامی",
+    "department": "خرید",
+    "role": "employee",
+    "manager_id": 1017,
+    "leave_balance_days": 3,
+    "employment_status": "active",
+    "hire_date": "1404-05-27"
+  },
+  "1034": {
+    "emp_id": 1034,
+    "full_name": "حامد نوری",
+    "department": "مالی",
+    "role": "employee",
+    "manager_id": 1013,
+    "leave_balance_days": 17,
+    "employment_status": "active",
+    "hire_date": "1403-01-20"
+  },
+  "1035": {
+    "emp_id": 1035,
+    "full_name": "نیلوفر رضایی",
+    "department": "منابع انسانی",
+    "role": "employee",
+    "manager_id": 1019,
+    "leave_balance_days": 11,
+    "employment_status": "active",
+    "hire_date": "1401-04-02"
+  },
+  "1036": {
+    "emp_id": 1036,
+    "full_name": "سپیده حسینی",
+    "department": "آی تی",
+    "role": "employee",
+    "manager_id": 1008,
+    "leave_balance_days": 15,
+    "employment_status": "active",
+    "hire_date": "1399-09-25"
+  },
+  "1037": {
+    "emp_id": 1037,
+    "full_name": "نیما امینی",
+    "department": "تولید",
+    "role": "employee",
+    "manager_id": 1009,
+    "leave_balance_days": 17,
+    "employment_status": "active",
+    "hire_date": "1400-05-17"
+  },
+  "1038": {
+    "emp_id": 1038,
+    "full_name": "فرهاد ترابی",
+    "department": "فروش",
+    "role": "employee",
+    "manager_id": 1016,
+    "leave_balance_days": 23,
+    "employment_status": "active",
+    "hire_date": "1404-04-23"
+  },
+  "1039": {
+    "emp_id": 1039,
+    "full_name": "الهام امینی",
+    "department": "خرید",
+    "role": "employee",
+    "manager_id": 1017,
+    "leave_balance_days": 14,
+    "employment_status": "active",
+    "hire_date": "1403-08-04"
+  },
+  "1040": {
+    "emp_id": 1040,
+    "full_name": "بهرام حسینی",
+    "department": "مالی",
+    "role": "employee",
+    "manager_id": 1013,
+    "leave_balance_days": 18,
+    "employment_status": "active",
+    "hire_date": "1403-04-19"
+  },
+  "1041": {
+    "emp_id": 1041,
+    "full_name": "علی حسینی",
+    "department": "منابع انسانی",
+    "role": "employee",
+    "manager_id": 1014,
+    "leave_balance_days": 1,
+    "employment_status": "active",
+    "hire_date": "1400-02-02"
+  },
+  "1042": {
+    "emp_id": 1042,
+    "full_name": "سارا رضایی",
+    "department": "آی تی",
+    "role": "employee",
+    "manager_id": 1008,
+    "leave_balance_days": 12,
+    "employment_status": "active",
+    "hire_date": "1402-04-15"
+  },
+  "1043": {
+    "emp_id": 1043,
+    "full_name": "نرگس محمدی",
+    "department": "آی تی",
+    "role": "employee",
+    "manager_id": 1008,
+    "leave_balance_days": 10,
+    "employment_status": "active",
+    "hire_date": "1401-08-01"
+  },
+  "1044": {
+    "emp_id": 1044,
+    "full_name": "رضا حسینی",
+    "department": "آی تی",
+    "role": "employee",
+    "manager_id": 1008,
+    "leave_balance_days": 14,
+    "employment_status": "active",
+    "hire_date": "1401-03-12"
+  },
+  "1045": {
+    "emp_id": 1045,
+    "full_name": "پویا کاظمی",
+    "department": "آی تی",
+    "role": "employee",
+    "manager_id": 1008,
+    "leave_balance_days": 9,
+    "employment_status": "active",
+    "hire_date": "1402-11-20"
+  },
+  "1046": {
+    "emp_id": 1046,
+    "full_name": "علی محمدی",
+    "department": "آی تی",
+    "role": "employee",
+    "manager_id": 1008,
+    "leave_balance_days": 11,
+    "employment_status": "active",
+    "hire_date": "1403-01-18"
+  },
+  "1047": {
+    "emp_id": 1047,
+    "full_name": "کیانوش رحیمی",
+    "department": "آی تی",
+    "role": "employee",
+    "manager_id": 1008,
+    "leave_balance_days": 0,
+    "employment_status": "active",
+    "hire_date": "1405-08-01"
+  },
+  "1048": {
+    "emp_id": 1048,
+    "full_name": "مریم فرهادی",
+    "department": "آی تی",
+    "role": "employee",
+    "manager_id": 1008,
+    "leave_balance_days": 5,
+    "employment_status": "inactive",
+    "hire_date": "1401-06-10"
+  },
+  "1049": {
+    "emp_id": 1049,
+    "full_name": "حامد شریفی",
+    "department": "آی تی",
+    "role": "employee",
+    "manager_id": 1008,
+    "leave_balance_days": 1,
+    "employment_status": "active",
+    "hire_date": "1403-09-05"
+  },
+  "1050": {
+    "emp_id": 1050,
+    "full_name": "آرش احمدی",
+    "department": "آی تی",
+    "role": "employee",
+    "manager_id": 1008,
+    "leave_balance_days": 16,
+    "employment_status": "active",
+    "hire_date": "1400-12-01"
+  },
+  "1051": {
+    "emp_id": 1051,
+    "full_name": "نگار سلیمانی",
+    "department": "آی تی",
+    "role": "employee",
+    "manager_id": 1008,
+    "leave_balance_days": 7,
+    "employment_status": "active",
+    "hire_date": "1403-04-22"
+  },
+  "1052": {
+    "emp_id": 1052,
+    "full_name": "میلاد نوری",
+    "department": "آی تی",
+    "role": "employee",
+    "manager_id": 1008,
+    "leave_balance_days": 13,
+    "employment_status": "active",
+    "hire_date": "1402-07-14"
+  },
+  "1053": {
+    "emp_id": 1053,
+    "full_name": "مهدی قاسمی",
+    "department": "منابع انسانی",
+    "role": "employee",
+    "manager_id": 1019,
+    "leave_balance_days": 21,
+    "employment_status": "active",
+    "hire_date": "1402-04-18"
+  },
+  "1054": {
+    "emp_id": 1054,
+    "full_name": "سپیده اسدی",
+    "department": "آی تی",
+    "role": "employee",
+    "manager_id": 1008,
+    "leave_balance_days": 15,
+    "employment_status": "active",
+    "hire_date": "1402-04-04"
+  },
+  "1055": {
+    "emp_id": 1055,
+    "full_name": "شادی نوری",
+    "department": "تولید",
+    "role": "employee",
+    "manager_id": 1009,
+    "leave_balance_days": 14,
+    "employment_status": "active",
+    "hire_date": "1404-01-22"
+  },
+  "1056": {
+    "emp_id": 1056,
+    "full_name": "رضا سلیمانی",
+    "department": "فروش",
+    "role": "employee",
+    "manager_id": 1011,
+    "leave_balance_days": 3,
+    "employment_status": "active",
+    "hire_date": "1400-04-07"
+  },
+  "1057": {
+    "emp_id": 1057,
+    "full_name": "نیما نادری",
+    "department": "خرید",
+    "role": "employee",
+    "manager_id": 1017,
+    "leave_balance_days": 14,
+    "employment_status": "active",
+    "hire_date": "1400-02-15"
+  },
+  "1058": {
+    "emp_id": 1058,
+    "full_name": "رضا عزیزی",
+    "department": "مالی",
+    "role": "employee",
+    "manager_id": 1013,
+    "leave_balance_days": 0,
+    "employment_status": "active",
+    "hire_date": "1399-04-06"
+  },
+  "1059": {
+    "emp_id": 1059,
+    "full_name": "نیلوفر باقری",
+    "department": "منابع انسانی",
+    "role": "employee",
+    "manager_id": 1019,
+    "leave_balance_days": 12,
+    "employment_status": "active",
+    "hire_date": "1399-03-13"
+  },
+  "1060": {
+    "emp_id": 1060,
+    "full_name": "نیما صادقی",
+    "department": "تولید",
+    "role": "employee",
+    "manager_id": 1010,
+    "leave_balance_days": 10,
+    "employment_status": "active",
+    "hire_date": "1402-02-10"
+  },
+  "1061": {
+    "emp_id": 1061,
+    "full_name": "احسان ملکی",
+    "department": "تولید",
+    "role": "employee",
+    "manager_id": 1010,
+    "leave_balance_days": 8,
+    "employment_status": "active",
+    "hire_date": "1402-06-15"
+  },
+  "1062": {
+    "emp_id": 1062,
+    "full_name": "فاطمه موسوی",
+    "department": "فروش",
+    "role": "employee",
+    "manager_id": 1011,
+    "leave_balance_days": 14,
+    "employment_status": "active",
+    "hire_date": "1401-07-23"
+  },
+  "1063": {
+    "emp_id": 1063,
+    "full_name": "حامد فرهادی",
+    "department": "خرید",
+    "role": "employee",
+    "manager_id": 1017,
+    "leave_balance_days": 1,
+    "employment_status": "active",
+    "hire_date": "1403-12-18"
+  },
+  "1064": {
+    "emp_id": 1064,
+    "full_name": "سارا محمدی",
+    "department": "مالی",
+    "role": "employee",
+    "manager_id": 1013,
+    "leave_balance_days": 15,
+    "employment_status": "active",
+    "hire_date": "1403-09-06"
+  },
+  "1065": {
+    "emp_id": 1065,
+    "full_name": "آزاده حسینی",
+    "department": "منابع انسانی",
+    "role": "employee",
+    "manager_id": 1014,
+    "leave_balance_days": 2,
+    "employment_status": "active",
+    "hire_date": "1403-02-22"
+  },
+  "1066": {
+    "emp_id": 1066,
+    "full_name": "الهام کریمی",
+    "department": "آی تی",
+    "role": "employee",
+    "manager_id": 1008,
+    "leave_balance_days": 18,
+    "employment_status": "active",
+    "hire_date": "1400-10-20"
+  },
+  "1067": {
+    "emp_id": 1067,
+    "full_name": "ترانه حسینی",
+    "department": "تولید",
+    "role": "employee",
+    "manager_id": 1009,
+    "leave_balance_days": 18,
+    "employment_status": "active",
+    "hire_date": "1403-09-11"
+  },
+  "1068": {
+    "emp_id": 1068,
+    "full_name": "فرهاد امینی",
+    "department": "فروش",
+    "role": "employee",
+    "manager_id": 1016,
+    "leave_balance_days": 7,
+    "employment_status": "active",
+    "hire_date": "1401-07-05"
+  },
+  "1069": {
+    "emp_id": 1069,
+    "full_name": "مهسا احمدی",
+    "department": "خرید",
+    "role": "employee",
+    "manager_id": 1017,
+    "leave_balance_days": 2,
+    "employment_status": "active",
+    "hire_date": "1399-08-20"
+  },
+  "1070": {
+    "emp_id": 1070,
+    "full_name": "مهدی طاهری",
+    "department": "مالی",
+    "role": "employee",
+    "manager_id": 1013,
+    "leave_balance_days": 8,
+    "employment_status": "active",
+    "hire_date": "1400-06-03"
+  },
+  "1071": {
+    "emp_id": 1071,
+    "full_name": "زهرا صادقی",
+    "department": "منابع انسانی",
+    "role": "employee",
+    "manager_id": 1014,
+    "leave_balance_days": 17,
+    "employment_status": "active",
+    "hire_date": "1404-05-20"
+  },
+  "1072": {
+    "emp_id": 1072,
+    "full_name": "یلدا صادقی",
+    "department": "آی تی",
+    "role": "employee",
+    "manager_id": 1008,
+    "leave_balance_days": 3,
+    "employment_status": "active",
+    "hire_date": "1400-05-04"
+  },
+  "1073": {
+    "emp_id": 1073,
+    "full_name": "یلدا کاظمی",
+    "department": "تولید",
+    "role": "employee",
+    "manager_id": 1009,
+    "leave_balance_days": 19,
+    "employment_status": "active",
+    "hire_date": "1400-12-11"
+  },
+  "1074": {
+    "emp_id": 1074,
+    "full_name": "احسان قاسمی",
+    "department": "فروش",
+    "role": "employee",
+    "manager_id": 1011,
+    "leave_balance_days": 1,
+    "employment_status": "active",
+    "hire_date": "1399-11-14"
+  },
+  "1075": {
+    "emp_id": 1075,
+    "full_name": "حسین رضایی",
+    "department": "خرید",
+    "role": "employee",
+    "manager_id": 1017,
+    "leave_balance_days": 4,
+    "employment_status": "active",
+    "hire_date": "1404-05-06"
+  },
+  "1076": {
+    "emp_id": 1076,
+    "full_name": "یلدا زارع",
+    "department": "مالی",
+    "role": "employee",
+    "manager_id": 1018,
+    "leave_balance_days": 0,
+    "employment_status": "active",
+    "hire_date": "1399-02-23"
+  },
+  "1077": {
+    "emp_id": 1077,
+    "full_name": "نازنین محمدی",
+    "department": "منابع انسانی",
+    "role": "employee",
+    "manager_id": 1014,
+    "leave_balance_days": 18,
+    "employment_status": "active",
+    "hire_date": "1403-03-14"
+  },
+  "1078": {
+    "emp_id": 1078,
+    "full_name": "حسین صادقی",
+    "department": "آی تی",
+    "role": "employee",
+    "manager_id": 1008,
+    "leave_balance_days": 1,
+    "employment_status": "active",
+    "hire_date": "1401-04-22"
+  },
+  "1079": {
+    "emp_id": 1079,
+    "full_name": "سعید نوری",
+    "department": "تولید",
+    "role": "employee",
+    "manager_id": 1009,
+    "leave_balance_days": 13,
+    "employment_status": "active",
+    "hire_date": "1403-12-05"
+  },
+  "1080": {
+    "emp_id": 1080,
+    "full_name": "کیانوش اکبری",
+    "department": "فروش",
+    "role": "employee",
+    "manager_id": 1011,
+    "leave_balance_days": 13,
+    "employment_status": "active",
+    "hire_date": "1399-03-24"
+  },
+  "1081": {
+    "emp_id": 1081,
+    "full_name": "نگار اکبری",
+    "department": "خرید",
+    "role": "employee",
+    "manager_id": 1017,
+    "leave_balance_days": 23,
+    "employment_status": "active",
+    "hire_date": "1400-05-06"
+  },
+  "1082": {
+    "emp_id": 1082,
+    "full_name": "فاطمه ملکی",
+    "department": "مالی",
+    "role": "employee",
+    "manager_id": 1013,
+    "leave_balance_days": 15,
+    "employment_status": "inactive",
+    "hire_date": "1400-04-27"
+  },
+  "1083": {
+    "emp_id": 1083,
+    "full_name": "مریم صادقی",
+    "department": "منابع انسانی",
+    "role": "employee",
+    "manager_id": 1019,
+    "leave_balance_days": 7,
+    "employment_status": "active",
+    "hire_date": "1400-01-22"
+  },
+  "1084": {
+    "emp_id": 1084,
+    "full_name": "الهام احمدی",
+    "department": "آی تی",
+    "role": "employee",
+    "manager_id": 1008,
+    "leave_balance_days": 2,
+    "employment_status": "active",
+    "hire_date": "1401-06-21"
+  },
+  "1085": {
+    "emp_id": 1085,
+    "full_name": "الهام امینی",
+    "department": "تولید",
+    "role": "employee",
+    "manager_id": 1015,
+    "leave_balance_days": 17,
+    "employment_status": "active",
+    "hire_date": "1401-01-04"
+  },
+  "1086": {
+    "emp_id": 1086,
+    "full_name": "آرش اسدی",
+    "department": "فروش",
+    "role": "employee",
+    "manager_id": 1016,
+    "leave_balance_days": 8,
+    "employment_status": "active",
+    "hire_date": "1399-02-20"
+  },
+  "1087": {
+    "emp_id": 1087,
+    "full_name": "مریم کبیری",
+    "department": "خرید",
+    "role": "employee",
+    "manager_id": 1017,
+    "leave_balance_days": 13,
+    "employment_status": "active",
+    "hire_date": "1403-09-04"
+  },
+  "1088": {
+    "emp_id": 1088,
+    "full_name": "سپیده فرهادی",
+    "department": "مالی",
+    "role": "employee",
+    "manager_id": 1018,
+    "leave_balance_days": 22,
+    "employment_status": "active",
+    "hire_date": "1402-01-17"
+  },
+  "1089": {
+    "emp_id": 1089,
+    "full_name": "زهرا نادری",
+    "department": "منابع انسانی",
+    "role": "employee",
+    "manager_id": 1014,
+    "leave_balance_days": 21,
+    "employment_status": "active",
+    "hire_date": "1401-10-11"
+  },
+  "1090": {
+    "emp_id": 1090,
+    "full_name": "کاوه قاسمی",
+    "department": "آی تی",
+    "role": "employee",
+    "manager_id": 1008,
+    "leave_balance_days": 13,
+    "employment_status": "active",
+    "hire_date": "1401-07-23"
+  },
+  "1091": {
+    "emp_id": 1091,
+    "full_name": "یلدا کاظمی",
+    "department": "تولید",
+    "role": "employee",
+    "manager_id": 1010,
+    "leave_balance_days": 21,
+    "employment_status": "active",
+    "hire_date": "1402-11-24"
+  },
+  "1092": {
+    "emp_id": 1092,
+    "full_name": "ترانه اسدی",
+    "department": "فروش",
+    "role": "employee",
+    "manager_id": 1011,
+    "leave_balance_days": 17,
+    "employment_status": "active",
+    "hire_date": "1399-05-10"
+  },
+  "1093": {
+    "emp_id": 1093,
+    "full_name": "شادی اکبری",
+    "department": "خرید",
+    "role": "employee",
+    "manager_id": 1012,
+    "leave_balance_days": 20,
+    "employment_status": "active",
+    "hire_date": "1401-08-15"
+  },
+  "1094": {
+    "emp_id": 1094,
+    "full_name": "فرهاد قاسمی",
+    "department": "مالی",
+    "role": "employee",
+    "manager_id": 1018,
+    "leave_balance_days": 23,
+    "employment_status": "active",
+    "hire_date": "1400-11-03"
+  },
+  "1095": {
+    "emp_id": 1095,
+    "full_name": "آزاده امینی",
+    "department": "منابع انسانی",
+    "role": "employee",
+    "manager_id": 1019,
+    "leave_balance_days": 10,
+    "employment_status": "active",
+    "hire_date": "1399-04-22"
+  },
+  "1096": {
+    "emp_id": 1096,
+    "full_name": "بهرام اکبری",
+    "department": "آی تی",
+    "role": "employee",
+    "manager_id": 1020,
+    "leave_balance_days": 0,
+    "employment_status": "active",
+    "hire_date": "1399-04-16"
+  },
+  "1097": {
+    "emp_id": 1097,
+    "full_name": "مهدی جعفری",
+    "department": "تولید",
+    "role": "employee",
+    "manager_id": 1015,
+    "leave_balance_days": 20,
+    "employment_status": "active",
+    "hire_date": "1403-04-23"
+  },
+  "1098": {
+    "emp_id": 1098,
+    "full_name": "نیلوفر سلیمانی",
+    "department": "فروش",
+    "role": "employee",
+    "manager_id": 1016,
+    "leave_balance_days": 20,
+    "employment_status": "active",
+    "hire_date": "1404-01-25"
+  },
+  "1099": {
+    "emp_id": 1099,
+    "full_name": "شادی شریفی",
+    "department": "خرید",
+    "role": "employee",
+    "manager_id": 1012,
+    "leave_balance_days": 22,
+    "employment_status": "active",
+    "hire_date": "1403-08-02"
+  },
+  "1100": {
+    "emp_id": 1100,
+    "full_name": "پویا جعفری",
+    "department": "مالی",
+    "role": "employee",
+    "manager_id": 1013,
+    "leave_balance_days": 14,
+    "employment_status": "active",
+    "hire_date": "1404-09-18"
+  },
+  "1101": {
+    "emp_id": 1101,
+    "full_name": "پریسا مرادی",
+    "department": "منابع انسانی",
+    "role": "employee",
+    "manager_id": 1019,
+    "leave_balance_days": 16,
+    "employment_status": "active",
+    "hire_date": "1402-09-15"
+  },
+  "1102": {
+    "emp_id": 1102,
+    "full_name": "هدی جعفری",
+    "department": "آی تی",
+    "role": "employee",
+    "manager_id": 1008,
+    "leave_balance_days": 7,
+    "employment_status": "active",
+    "hire_date": "1404-05-25"
+  },
+  "1103": {
+    "emp_id": 1103,
+    "full_name": "نیلوفر عزیزی",
+    "department": "تولید",
+    "role": "employee",
+    "manager_id": 1015,
+    "leave_balance_days": 14,
+    "employment_status": "active",
+    "hire_date": "1399-12-10"
+  },
+  "1104": {
+    "emp_id": 1104,
+    "full_name": "مسعود احمدی",
+    "department": "فروش",
+    "role": "employee",
+    "manager_id": 1011,
+    "leave_balance_days": 17,
+    "employment_status": "active",
+    "hire_date": "1399-03-05"
+  },
+  "1105": {
+    "emp_id": 1105,
+    "full_name": "فاطمه زارع",
+    "department": "خرید",
+    "role": "employee",
+    "manager_id": 1012,
+    "leave_balance_days": 6,
+    "employment_status": "active",
+    "hire_date": "1399-07-14"
+  },
+  "1106": {
+    "emp_id": 1106,
+    "full_name": "نازنین جعفری",
+    "department": "مالی",
+    "role": "employee",
+    "manager_id": 1018,
+    "leave_balance_days": 6,
+    "employment_status": "active",
+    "hire_date": "1402-07-25"
+  },
+  "1107": {
+    "emp_id": 1107,
+    "full_name": "سپیده سلیمانی",
+    "department": "منابع انسانی",
+    "role": "employee",
+    "manager_id": 1014,
+    "leave_balance_days": 11,
+    "employment_status": "active",
+    "hire_date": "1401-07-28"
+  },
+  "1108": {
+    "emp_id": 1108,
+    "full_name": "نازنین کبیری",
+    "department": "آی تی",
+    "role": "employee",
+    "manager_id": 1020,
+    "leave_balance_days": 19,
+    "employment_status": "active",
+    "hire_date": "1400-08-08"
+  },
+  "1109": {
+    "emp_id": 1109,
+    "full_name": "شادی باقری",
+    "department": "تولید",
+    "role": "employee",
+    "manager_id": 1010,
+    "leave_balance_days": 10,
+    "employment_status": "inactive",
+    "hire_date": "1404-11-26"
+  },
+  "1110": {
+    "emp_id": 1110,
+    "full_name": "کیانوش نجفی",
+    "department": "فروش",
+    "role": "employee",
+    "manager_id": 1016,
+    "leave_balance_days": 4,
+    "employment_status": "active",
+    "hire_date": "1403-09-01"
+  },
+  "1111": {
+    "emp_id": 1111,
+    "full_name": "مینا اسدی",
+    "department": "خرید",
+    "role": "employee",
+    "manager_id": 1017,
+    "leave_balance_days": 2,
+    "employment_status": "active",
+    "hire_date": "1404-07-05"
+  },
+  "1112": {
+    "emp_id": 1112,
+    "full_name": "آرش محمدی",
+    "department": "مالی",
+    "role": "employee",
+    "manager_id": 1018,
+    "leave_balance_days": 10,
+    "employment_status": "active",
+    "hire_date": "1400-08-11"
+  },
+  "1113": {
+    "emp_id": 1113,
+    "full_name": "فاطمه موسوی",
+    "department": "منابع انسانی",
+    "role": "employee",
+    "manager_id": 1019,
+    "leave_balance_days": 13,
+    "employment_status": "active",
+    "hire_date": "1401-02-16"
+  },
+  "1114": {
+    "emp_id": 1114,
+    "full_name": "نازنین محمدی",
+    "department": "آی تی",
+    "role": "employee",
+    "manager_id": 1008,
+    "leave_balance_days": 11,
+    "employment_status": "active",
+    "hire_date": "1400-11-03"
+  },
+  "1115": {
+    "emp_id": 1115,
+    "full_name": "حسین بهرامی",
+    "department": "تولید",
+    "role": "employee",
+    "manager_id": 1015,
+    "leave_balance_days": 7,
+    "employment_status": "inactive",
+    "hire_date": "1400-01-20"
+  },
+  "1116": {
+    "emp_id": 1116,
+    "full_name": "سینا کاظمی",
+    "department": "فروش",
+    "role": "employee",
+    "manager_id": 1011,
+    "leave_balance_days": 3,
+    "employment_status": "active",
+    "hire_date": "1403-04-15"
+  },
+  "1117": {
+    "emp_id": 1117,
+    "full_name": "زهرا رحیمی",
+    "department": "خرید",
+    "role": "employee",
+    "manager_id": 1017,
+    "leave_balance_days": 23,
+    "employment_status": "active",
+    "hire_date": "1404-02-25"
+  },
+  "1118": {
+    "emp_id": 1118,
+    "full_name": "کاوه کریمی",
+    "department": "مالی",
+    "role": "employee",
+    "manager_id": 1013,
+    "leave_balance_days": 9,
+    "employment_status": "active",
+    "hire_date": "1403-11-13"
+  },
+  "1119": {
+    "emp_id": 1119,
+    "full_name": "میلاد حسینی",
+    "department": "منابع انسانی",
+    "role": "employee",
+    "manager_id": 1019,
+    "leave_balance_days": 20,
+    "employment_status": "active",
+    "hire_date": "1400-02-23"
+  },
+  "1120": {
+    "emp_id": 1120,
+    "full_name": "علی محمدی",
+    "department": "فروش",
+    "role": "employee",
+    "manager_id": 1016,
+    "leave_balance_days": 15,
+    "employment_status": "active",
+    "hire_date": "1401-10-10"
+  },
+  "1121": {
+    "emp_id": 1121,
+    "full_name": "بهاره اکبری",
+    "department": "تولید",
+    "role": "employee",
+    "manager_id": 1010,
+    "leave_balance_days": 18,
+    "employment_status": "active",
+    "hire_date": "1399-06-18"
+  },
+  "1122": {
+    "emp_id": 1122,
+    "full_name": "زهرا حسینی",
+    "department": "فروش",
+    "role": "employee",
+    "manager_id": 1016,
+    "leave_balance_days": 10,
+    "employment_status": "active",
+    "hire_date": "1399-07-27"
+  },
+  "1123": {
+    "emp_id": 1123,
+    "full_name": "سعید نادری",
+    "department": "خرید",
+    "role": "employee",
+    "manager_id": 1017,
+    "leave_balance_days": 20,
+    "employment_status": "active",
+    "hire_date": "1402-12-05"
+  },
+  "1124": {
+    "emp_id": 1124,
+    "full_name": "آرش کبیری",
+    "department": "مالی",
+    "role": "employee",
+    "manager_id": 1018,
+    "leave_balance_days": 20,
+    "employment_status": "active",
+    "hire_date": "1401-10-26"
+  },
+  "1125": {
+    "emp_id": 1125,
+    "full_name": "مهسا نادری",
+    "department": "منابع انسانی",
+    "role": "employee",
+    "manager_id": 1019,
+    "leave_balance_days": 18,
+    "employment_status": "active",
+    "hire_date": "1401-06-28"
+  },
+  "1126": {
+    "emp_id": 1126,
+    "full_name": "امیر موسوی",
+    "department": "آی تی",
+    "role": "employee",
+    "manager_id": 1008,
+    "leave_balance_days": 7,
+    "employment_status": "active",
+    "hire_date": "1402-10-20"
+  },
+  "1127": {
+    "emp_id": 1127,
+    "full_name": "فاطمه احمدی",
+    "department": "تولید",
+    "role": "employee",
+    "manager_id": 1015,
+    "leave_balance_days": 10,
+    "employment_status": "inactive",
+    "hire_date": "1400-08-07"
+  },
+  "1128": {
+    "emp_id": 1128,
+    "full_name": "احسان احمدی",
+    "department": "فروش",
+    "role": "employee",
+    "manager_id": 1016,
+    "leave_balance_days": 19,
+    "employment_status": "active",
+    "hire_date": "1404-05-18"
+  },
+  "1129": {
+    "emp_id": 1129,
+    "full_name": "سمیرا فرهادی",
+    "department": "خرید",
+    "role": "employee",
+    "manager_id": 1012,
+    "leave_balance_days": 23,
+    "employment_status": "active",
+    "hire_date": "1402-08-18"
+  },
+  "1130": {
+    "emp_id": 1130,
+    "full_name": "هدی عزیزی",
+    "department": "مالی",
+    "role": "employee",
+    "manager_id": 1013,
+    "leave_balance_days": 14,
+    "employment_status": "active",
+    "hire_date": "1399-02-10"
+  },
+  "1131": {
+    "emp_id": 1131,
+    "full_name": "الهام زارع",
+    "department": "منابع انسانی",
+    "role": "employee",
+    "manager_id": 1014,
+    "leave_balance_days": 21,
+    "employment_status": "active",
+    "hire_date": "1403-06-16"
+  },
+  "1132": {
+    "emp_id": 1132,
+    "full_name": "شادی کبیری",
+    "department": "آی تی",
+    "role": "employee",
+    "manager_id": 1020,
+    "leave_balance_days": 11,
+    "employment_status": "active",
+    "hire_date": "1404-08-09"
+  },
+  "1133": {
+    "emp_id": 1133,
+    "full_name": "احسان شریفی",
+    "department": "تولید",
+    "role": "employee",
+    "manager_id": 1010,
+    "leave_balance_days": 6,
+    "employment_status": "active",
+    "hire_date": "1401-02-24"
+  },
+  "1134": {
+    "emp_id": 1134,
+    "full_name": "میلاد فرهادی",
+    "department": "فروش",
+    "role": "employee",
+    "manager_id": 1011,
+    "leave_balance_days": 8,
+    "employment_status": "active",
+    "hire_date": "1404-10-25"
+  },
+  "1135": {
+    "emp_id": 1135,
+    "full_name": "سعید نجفی",
+    "department": "خرید",
+    "role": "employee",
+    "manager_id": 1017,
+    "leave_balance_days": 7,
+    "employment_status": "active",
+    "hire_date": "1401-03-10"
+  },
+  "1136": {
+    "emp_id": 1136,
+    "full_name": "نازنین کاظمی",
+    "department": "مالی",
+    "role": "employee",
+    "manager_id": 1013,
+    "leave_balance_days": 1,
+    "employment_status": "active",
+    "hire_date": "1403-05-23"
+  },
+  "1137": {
+    "emp_id": 1137,
+    "full_name": "نیلوفر کریمی",
+    "department": "منابع انسانی",
+    "role": "employee",
+    "manager_id": 1014,
+    "leave_balance_days": 18,
+    "employment_status": "active",
+    "hire_date": "1401-08-16"
+  },
+  "1138": {
+    "emp_id": 1138,
+    "full_name": "نرگس رحیمی",
+    "department": "آی تی",
+    "role": "employee",
+    "manager_id": 1020,
+    "leave_balance_days": 8,
+    "employment_status": "active",
+    "hire_date": "1402-02-27"
+  },
+  "1139": {
+    "emp_id": 1139,
+    "full_name": "الهام باقری",
+    "department": "تولید",
+    "role": "employee",
+    "manager_id": 1009,
+    "leave_balance_days": 20,
+    "employment_status": "active",
+    "hire_date": "1404-01-05"
+  },
+  "1140": {
+    "emp_id": 1140,
+    "full_name": "سپیده صادقی",
+    "department": "فروش",
+    "role": "employee",
+    "manager_id": 1011,
+    "leave_balance_days": 7,
+    "employment_status": "active",
+    "hire_date": "1399-09-25"
+  },
+  "1141": {
+    "emp_id": 1141,
+    "full_name": "بهاره مرادی",
+    "department": "خرید",
+    "role": "employee",
+    "manager_id": 1017,
+    "leave_balance_days": 7,
+    "employment_status": "active",
+    "hire_date": "1403-07-15"
+  },
+  "1142": {
+    "emp_id": 1142,
+    "full_name": "کاوه ملکی",
+    "department": "مالی",
+    "role": "employee",
+    "manager_id": 1018,
+    "leave_balance_days": 13,
+    "employment_status": "active",
+    "hire_date": "1401-10-20"
+  },
+  "1143": {
+    "emp_id": 1143,
+    "full_name": "ترانه کبیری",
+    "department": "منابع انسانی",
+    "role": "employee",
+    "manager_id": 1014,
+    "leave_balance_days": 24,
+    "employment_status": "active",
+    "hire_date": "1400-11-07"
+  },
+  "1144": {
+    "emp_id": 1144,
+    "full_name": "امیر رحیمی",
+    "department": "آی تی",
+    "role": "employee",
+    "manager_id": 1020,
+    "leave_balance_days": 17,
+    "employment_status": "active",
+    "hire_date": "1399-03-01"
+  },
+  "1145": {
+    "emp_id": 1145,
+    "full_name": "پریسا زارع",
+    "department": "تولید",
+    "role": "employee",
+    "manager_id": 1010,
+    "leave_balance_days": 9,
+    "employment_status": "active",
+    "hire_date": "1399-04-10"
+  },
+  "1146": {
+    "emp_id": 1146,
+    "full_name": "مهسا حسینی",
+    "department": "فروش",
+    "role": "employee",
+    "manager_id": 1016,
+    "leave_balance_days": 8,
+    "employment_status": "active",
+    "hire_date": "1404-10-22"
+  },
+  "1147": {
+    "emp_id": 1147,
+    "full_name": "شادی کریمی",
+    "department": "خرید",
+    "role": "employee",
+    "manager_id": 1012,
+    "leave_balance_days": 20,
+    "employment_status": "active",
+    "hire_date": "1400-05-27"
+  },
+  "1148": {
+    "emp_id": 1148,
+    "full_name": "مهدی محمدی",
+    "department": "مالی",
+    "role": "employee",
+    "manager_id": 1013,
+    "leave_balance_days": 9,
+    "employment_status": "active",
+    "hire_date": "1403-12-27"
+  },
+  "1149": {
+    "emp_id": 1149,
+    "full_name": "پریسا کریمی",
+    "department": "منابع انسانی",
+    "role": "employee",
+    "manager_id": 1019,
+    "leave_balance_days": 9,
+    "employment_status": "active",
+    "hire_date": "1404-07-09"
+  },
+  "1150": {
+    "emp_id": 1150,
+    "full_name": "پریسا حسینی",
+    "department": "آی تی",
+    "role": "employee",
+    "manager_id": 1020,
+    "leave_balance_days": 13,
+    "employment_status": "active",
+    "hire_date": "1404-06-20"
+  },
+  "1151": {
+    "emp_id": 1151,
+    "full_name": "محمد حسینی",
+    "department": "تولید",
+    "role": "employee",
+    "manager_id": 1010,
+    "leave_balance_days": 21,
+    "employment_status": "active",
+    "hire_date": "1403-10-01"
+  },
+  "1152": {
+    "emp_id": 1152,
+    "full_name": "سپیده محمدی",
+    "department": "فروش",
+    "role": "employee",
+    "manager_id": 1016,
+    "leave_balance_days": 5,
+    "employment_status": "active",
+    "hire_date": "1402-09-21"
+  },
+  "1153": {
+    "emp_id": 1153,
+    "full_name": "مسعود رحیمی",
+    "department": "خرید",
+    "role": "employee",
+    "manager_id": 1017,
+    "leave_balance_days": 13,
+    "employment_status": "active",
+    "hire_date": "1404-08-03"
+  },
+  "1154": {
+    "emp_id": 1154,
+    "full_name": "مریم نادری",
+    "department": "مالی",
+    "role": "employee",
+    "manager_id": 1018,
+    "leave_balance_days": 21,
+    "employment_status": "active",
+    "hire_date": "1399-03-11"
+  },
+  "1155": {
+    "emp_id": 1155,
+    "full_name": "نیلوفر صادقی",
+    "department": "منابع انسانی",
+    "role": "employee",
+    "manager_id": 1019,
+    "leave_balance_days": 12,
+    "employment_status": "active",
+    "hire_date": "1403-01-15"
+  },
+  "1156": {
+    "emp_id": 1156,
+    "full_name": "سارا موسوی",
+    "department": "آی تی",
+    "role": "employee",
+    "manager_id": 1008,
+    "leave_balance_days": 24,
+    "employment_status": "active",
+    "hire_date": "1402-09-27"
+  },
+  "1157": {
+    "emp_id": 1157,
+    "full_name": "نازنین جعفری",
+    "department": "تولید",
+    "role": "employee",
+    "manager_id": 1009,
+    "leave_balance_days": 6,
+    "employment_status": "active",
+    "hire_date": "1403-06-20"
+  },
+  "1158": {
+    "emp_id": 1158,
+    "full_name": "پریسا بهرامی",
+    "department": "فروش",
+    "role": "employee",
+    "manager_id": 1016,
+    "leave_balance_days": 8,
+    "employment_status": "active",
+    "hire_date": "1403-03-10"
+  },
+  "1159": {
+    "emp_id": 1159,
+    "full_name": "نیلوفر کریمی",
+    "department": "خرید",
+    "role": "employee",
+    "manager_id": 1017,
+    "leave_balance_days": 20,
+    "employment_status": "inactive",
+    "hire_date": "1403-04-23"
+  },
+  "1160": {
+    "emp_id": 1160,
+    "full_name": "کاوه طاهری",
+    "department": "مالی",
+    "role": "employee",
+    "manager_id": 1013,
+    "leave_balance_days": 13,
+    "employment_status": "inactive",
+    "hire_date": "1399-04-27"
+  },
+  "1161": {
+    "emp_id": 1161,
+    "full_name": "مهسا کریمی",
+    "department": "منابع انسانی",
+    "role": "employee",
+    "manager_id": 1014,
+    "leave_balance_days": 4,
+    "employment_status": "active",
+    "hire_date": "1402-12-10"
+  },
+  "1162": {
+    "emp_id": 1162,
+    "full_name": "نگار نجفی",
+    "department": "آی تی",
+    "role": "employee",
+    "manager_id": 1020,
+    "leave_balance_days": 15,
+    "employment_status": "active",
+    "hire_date": "1400-08-18"
+  },
+  "1163": {
+    "emp_id": 1163,
+    "full_name": "فاطمه فرهادی",
+    "department": "تولید",
+    "role": "employee",
+    "manager_id": 1009,
+    "leave_balance_days": 16,
+    "employment_status": "active",
+    "hire_date": "1404-03-28"
+  },
+  "1164": {
+    "emp_id": 1164,
+    "full_name": "مسعود بهرامی",
+    "department": "فروش",
+    "role": "employee",
+    "manager_id": 1011,
+    "leave_balance_days": 13,
+    "employment_status": "active",
+    "hire_date": "1401-09-09"
+  },
+  "1165": {
+    "emp_id": 1165,
+    "full_name": "جواد کبیری",
+    "department": "خرید",
+    "role": "employee",
+    "manager_id": 1012,
+    "leave_balance_days": 18,
+    "employment_status": "active",
+    "hire_date": "1403-11-16"
+  },
+  "1166": {
+    "emp_id": 1166,
+    "full_name": "پریسا طاهری",
+    "department": "مالی",
+    "role": "employee",
+    "manager_id": 1013,
+    "leave_balance_days": 10,
+    "employment_status": "active",
+    "hire_date": "1403-09-13"
+  },
+  "1167": {
+    "emp_id": 1167,
+    "full_name": "سارا ملکی",
+    "department": "منابع انسانی",
+    "role": "employee",
+    "manager_id": 1019,
+    "leave_balance_days": 22,
+    "employment_status": "active",
+    "hire_date": "1400-10-13"
+  },
+  "1168": {
+    "emp_id": 1168,
+    "full_name": "نگار محمدی",
+    "department": "آی تی",
+    "role": "employee",
+    "manager_id": 1008,
+    "leave_balance_days": 15,
+    "employment_status": "active",
+    "hire_date": "1404-07-13"
+  },
+  "1169": {
+    "emp_id": 1169,
+    "full_name": "حامد باقری",
+    "department": "تولید",
+    "role": "employee",
+    "manager_id": 1015,
+    "leave_balance_days": 4,
+    "employment_status": "active",
+    "hire_date": "1403-10-11"
+  },
+  "1170": {
+    "emp_id": 1170,
+    "full_name": "پریسا کریمی",
+    "department": "فروش",
+    "role": "employee",
+    "manager_id": 1011,
+    "leave_balance_days": 14,
+    "employment_status": "active",
+    "hire_date": "1399-12-05"
+  },
+  "1171": {
+    "emp_id": 1171,
+    "full_name": "حامد حسینی",
+    "department": "خرید",
+    "role": "employee",
+    "manager_id": 1017,
+    "leave_balance_days": 8,
+    "employment_status": "active",
+    "hire_date": "1401-10-23"
+  },
+  "1172": {
+    "emp_id": 1172,
+    "full_name": "امیر ملکی",
+    "department": "مالی",
+    "role": "employee",
+    "manager_id": 1018,
+    "leave_balance_days": 21,
+    "employment_status": "active",
+    "hire_date": "1403-07-11"
+  },
+  "1173": {
+    "emp_id": 1173,
+    "full_name": "نازنین محمدی",
+    "department": "منابع انسانی",
+    "role": "employee",
+    "manager_id": 1019,
+    "leave_balance_days": 7,
+    "employment_status": "active",
+    "hire_date": "1404-11-10"
+  },
+  "1174": {
+    "emp_id": 1174,
+    "full_name": "امیر نادری",
+    "department": "آی تی",
+    "role": "employee",
+    "manager_id": 1008,
+    "leave_balance_days": 24,
+    "employment_status": "active",
+    "hire_date": "1404-12-28"
+  },
+  "1175": {
+    "emp_id": 1175,
+    "full_name": "پریسا رحیمی",
+    "department": "تولید",
+    "role": "employee",
+    "manager_id": 1009,
+    "leave_balance_days": 0,
+    "employment_status": "active",
+    "hire_date": "1399-06-26"
+  },
+  "1176": {
+    "emp_id": 1176,
+    "full_name": "جواد نوری",
+    "department": "فروش",
+    "role": "employee",
+    "manager_id": 1011,
+    "leave_balance_days": 4,
+    "employment_status": "active",
+    "hire_date": "1400-09-14"
+  },
+  "1177": {
+    "emp_id": 1177,
+    "full_name": "کیانوش رحیمی",
+    "department": "خرید",
+    "role": "employee",
+    "manager_id": 1012,
+    "leave_balance_days": 12,
+    "employment_status": "active",
+    "hire_date": "1403-11-08"
+  },
+  "1178": {
+    "emp_id": 1178,
+    "full_name": "مینا کاظمی",
+    "department": "مالی",
+    "role": "employee",
+    "manager_id": 1018,
+    "leave_balance_days": 20,
+    "employment_status": "active",
+    "hire_date": "1401-08-09"
+  },
+  "1179": {
+    "emp_id": 1179,
+    "full_name": "مهسا حیدری",
+    "department": "منابع انسانی",
+    "role": "employee",
+    "manager_id": 1014,
+    "leave_balance_days": 17,
+    "employment_status": "active",
+    "hire_date": "1400-02-15"
+  },
+  "1180": {
+    "emp_id": 1180,
+    "full_name": "مینا صادقی",
+    "department": "آی تی",
+    "role": "employee",
+    "manager_id": 1020,
+    "leave_balance_days": 13,
+    "employment_status": "active",
+    "hire_date": "1404-05-15"
+  },
+  "1181": {
+    "emp_id": 1181,
+    "full_name": "میلاد سلیمانی",
+    "department": "تولید",
+    "role": "employee",
+    "manager_id": 1010,
+    "leave_balance_days": 3,
+    "employment_status": "active",
+    "hire_date": "1400-07-19"
+  },
+  "1182": {
+    "emp_id": 1182,
+    "full_name": "سپیده صادقی",
+    "department": "فروش",
+    "role": "employee",
+    "manager_id": 1016,
+    "leave_balance_days": 9,
+    "employment_status": "active",
+    "hire_date": "1399-11-13"
+  },
+  "1183": {
+    "emp_id": 1183,
+    "full_name": "علی اسدی",
+    "department": "خرید",
+    "role": "employee",
+    "manager_id": 1017,
+    "leave_balance_days": 24,
+    "employment_status": "active",
+    "hire_date": "1404-01-20"
+  },
+  "1184": {
+    "emp_id": 1184,
+    "full_name": "جواد بهرامی",
+    "department": "مالی",
+    "role": "employee",
+    "manager_id": 1018,
+    "leave_balance_days": 19,
+    "employment_status": "active",
+    "hire_date": "1401-04-21"
+  },
+  "1185": {
+    "emp_id": 1185,
+    "full_name": "ترانه موسوی",
+    "department": "منابع انسانی",
+    "role": "employee",
+    "manager_id": 1014,
+    "leave_balance_days": 23,
+    "employment_status": "active",
+    "hire_date": "1404-11-27"
+  },
+  "1186": {
+    "emp_id": 1186,
+    "full_name": "سعید حیدری",
+    "department": "آی تی",
+    "role": "employee",
+    "manager_id": 1008,
+    "leave_balance_days": 1,
+    "employment_status": "active",
+    "hire_date": "1401-08-02"
+  },
+  "1187": {
+    "emp_id": 1187,
+    "full_name": "زهرا کبیری",
+    "department": "تولید",
+    "role": "employee",
+    "manager_id": 1015,
+    "leave_balance_days": 9,
+    "employment_status": "active",
+    "hire_date": "1401-12-14"
+  },
+  "1188": {
+    "emp_id": 1188,
+    "full_name": "میلاد کاظمی",
+    "department": "فروش",
+    "role": "employee",
+    "manager_id": 1011,
+    "leave_balance_days": 11,
+    "employment_status": "active",
+    "hire_date": "1403-09-09"
+  },
+  "1189": {
+    "emp_id": 1189,
+    "full_name": "احسان ترابی",
+    "department": "خرید",
+    "role": "employee",
+    "manager_id": 1012,
+    "leave_balance_days": 15,
+    "employment_status": "active",
+    "hire_date": "1401-12-28"
+  },
+  "1190": {
+    "emp_id": 1190,
+    "full_name": "پویا جعفری",
+    "department": "مالی",
+    "role": "employee",
+    "manager_id": 1018,
+    "leave_balance_days": 4,
+    "employment_status": "active",
+    "hire_date": "1400-11-24"
+  },
+  "1191": {
+    "emp_id": 1191,
+    "full_name": "یلدا نوری",
+    "department": "منابع انسانی",
+    "role": "employee",
+    "manager_id": 1019,
+    "leave_balance_days": 12,
+    "employment_status": "active",
+    "hire_date": "1399-05-18"
+  },
+  "1192": {
+    "emp_id": 1192,
+    "full_name": "مهسا نوری",
+    "department": "آی تی",
+    "role": "employee",
+    "manager_id": 1008,
+    "leave_balance_days": 21,
+    "employment_status": "active",
+    "hire_date": "1401-10-13"
+  },
+  "1193": {
+    "emp_id": 1193,
+    "full_name": "زهرا کریمی",
+    "department": "تولید",
+    "role": "employee",
+    "manager_id": 1015,
+    "leave_balance_days": 15,
+    "employment_status": "active",
+    "hire_date": "1399-10-18"
+  },
+  "1194": {
+    "emp_id": 1194,
+    "full_name": "ترانه شریفی",
+    "department": "فروش",
+    "role": "employee",
+    "manager_id": 1016,
+    "leave_balance_days": 20,
+    "employment_status": "active",
+    "hire_date": "1402-12-10"
+  },
+  "1195": {
+    "emp_id": 1195,
+    "full_name": "پویا کاظمی",
+    "department": "خرید",
+    "role": "employee",
+    "manager_id": 1017,
+    "leave_balance_days": 1,
+    "employment_status": "active",
+    "hire_date": "1401-08-04"
+  },
+  "1196": {
+    "emp_id": 1196,
+    "full_name": "سینا حیدری",
+    "department": "مالی",
+    "role": "employee",
+    "manager_id": 1013,
+    "leave_balance_days": 12,
+    "employment_status": "active",
+    "hire_date": "1402-06-22"
+  },
+  "1197": {
+    "emp_id": 1197,
+    "full_name": "مینا کبیری",
+    "department": "منابع انسانی",
+    "role": "employee",
+    "manager_id": 1019,
+    "leave_balance_days": 13,
+    "employment_status": "active",
+    "hire_date": "1404-02-27"
+  },
+  "1198": {
+    "emp_id": 1198,
+    "full_name": "ترانه نادری",
+    "department": "آی تی",
+    "role": "employee",
+    "manager_id": 1020,
+    "leave_balance_days": 8,
+    "employment_status": "active",
+    "hire_date": "1399-12-12"
+  },
+  "1199": {
+    "emp_id": 1199,
+    "full_name": "پریسا جعفری",
+    "department": "تولید",
+    "role": "employee",
+    "manager_id": 1009,
+    "leave_balance_days": 11,
+    "employment_status": "active",
+    "hire_date": "1399-11-12"
+  },
+  "1200": {
+    "emp_id": 1200,
+    "full_name": "رضا سلیمانی",
+    "department": "فروش",
+    "role": "employee",
+    "manager_id": 1016,
+    "leave_balance_days": 3,
+    "employment_status": "active",
+    "hire_date": "1402-02-22"
+  },
+  "1201": {
+    "emp_id": 1201,
+    "full_name": "بهاره رضایی",
+    "department": "خرید",
+    "role": "employee",
+    "manager_id": 1012,
+    "leave_balance_days": 10,
+    "employment_status": "active",
+    "hire_date": "1400-03-26"
+  },
+  "1202": {
+    "emp_id": 1202,
+    "full_name": "مهدی نجفی",
+    "department": "مالی",
+    "role": "employee",
+    "manager_id": 1013,
+    "leave_balance_days": 6,
+    "employment_status": "active",
+    "hire_date": "1403-04-27"
+  },
+  "1203": {
+    "emp_id": 1203,
+    "full_name": "نرگس بهرامی",
+    "department": "منابع انسانی",
+    "role": "employee",
+    "manager_id": 1014,
+    "leave_balance_days": 19,
+    "employment_status": "active",
+    "hire_date": "1399-05-28"
+  },
+  "1204": {
+    "emp_id": 1204,
+    "full_name": "نیما طاهری",
+    "department": "آی تی",
+    "role": "employee",
+    "manager_id": 1008,
+    "leave_balance_days": 5,
+    "employment_status": "active",
+    "hire_date": "1399-11-28"
+  },
+  "1205": {
+    "emp_id": 1205,
+    "full_name": "نیما رضایی",
+    "department": "تولید",
+    "role": "employee",
+    "manager_id": 1009,
+    "leave_balance_days": 7,
+    "employment_status": "active",
+    "hire_date": "1403-06-01"
+  },
+  "1206": {
+    "emp_id": 1206,
+    "full_name": "احسان محمدی",
+    "department": "فروش",
+    "role": "employee",
+    "manager_id": 1011,
+    "leave_balance_days": 13,
+    "employment_status": "active",
+    "hire_date": "1403-02-24"
+  },
+  "1207": {
+    "emp_id": 1207,
+    "full_name": "هدی جعفری",
+    "department": "خرید",
+    "role": "employee",
+    "manager_id": 1012,
+    "leave_balance_days": 16,
+    "employment_status": "active",
+    "hire_date": "1403-02-15"
+  },
+  "1208": {
+    "emp_id": 1208,
+    "full_name": "ترانه محمدی",
+    "department": "مالی",
+    "role": "employee",
+    "manager_id": 1013,
+    "leave_balance_days": 21,
+    "employment_status": "active",
+    "hire_date": "1403-05-15"
+  },
+  "1209": {
+    "emp_id": 1209,
+    "full_name": "رضا باقری",
+    "department": "منابع انسانی",
+    "role": "employee",
+    "manager_id": 1014,
+    "leave_balance_days": 13,
+    "employment_status": "active",
+    "hire_date": "1404-02-16"
+  },
+  "1210": {
+    "emp_id": 1210,
+    "full_name": "مهدی حیدری",
+    "department": "آی تی",
+    "role": "employee",
+    "manager_id": 1020,
+    "leave_balance_days": 19,
+    "employment_status": "active",
+    "hire_date": "1400-02-05"
+  },
+  "1211": {
+    "emp_id": 1211,
+    "full_name": "ترانه عزیزی",
+    "department": "تولید",
+    "role": "employee",
+    "manager_id": 1010,
+    "leave_balance_days": 22,
+    "employment_status": "active",
+    "hire_date": "1401-07-20"
+  },
+  "1212": {
+    "emp_id": 1212,
+    "full_name": "مهسا قاسمی",
+    "department": "فروش",
+    "role": "employee",
+    "manager_id": 1016,
+    "leave_balance_days": 3,
+    "employment_status": "active",
+    "hire_date": "1404-02-28"
+  },
+  "1213": {
+    "emp_id": 1213,
+    "full_name": "شادی جعفری",
+    "department": "خرید",
+    "role": "employee",
+    "manager_id": 1012,
+    "leave_balance_days": 13,
+    "employment_status": "active",
+    "hire_date": "1401-08-13"
+  },
+  "1214": {
+    "emp_id": 1214,
+    "full_name": "سعید احمدی",
+    "department": "مالی",
+    "role": "employee",
+    "manager_id": 1018,
+    "leave_balance_days": 21,
+    "employment_status": "active",
+    "hire_date": "1401-06-05"
+  },
+  "1215": {
+    "emp_id": 1215,
+    "full_name": "مهدی حسینی",
+    "department": "منابع انسانی",
+    "role": "employee",
+    "manager_id": 1019,
+    "leave_balance_days": 2,
+    "employment_status": "active",
+    "hire_date": "1402-02-24"
+  },
+  "1216": {
+    "emp_id": 1216,
+    "full_name": "نیما طاهری",
+    "department": "آی تی",
+    "role": "employee",
+    "manager_id": 1020,
+    "leave_balance_days": 17,
+    "employment_status": "active",
+    "hire_date": "1403-06-22"
+  },
+  "1217": {
+    "emp_id": 1217,
+    "full_name": "نگار نوری",
+    "department": "تولید",
+    "role": "employee",
+    "manager_id": 1009,
+    "leave_balance_days": 24,
+    "employment_status": "active",
+    "hire_date": "1402-12-02"
+  },
+  "1218": {
+    "emp_id": 1218,
+    "full_name": "بهاره صادقی",
+    "department": "فروش",
+    "role": "employee",
+    "manager_id": 1016,
+    "leave_balance_days": 18,
+    "employment_status": "active",
+    "hire_date": "1403-04-05"
+  },
+  "1219": {
+    "emp_id": 1219,
+    "full_name": "بهرام ملکی",
+    "department": "خرید",
+    "role": "employee",
+    "manager_id": 1017,
+    "leave_balance_days": 17,
+    "employment_status": "active",
+    "hire_date": "1401-02-25"
+  },
+  "1220": {
+    "emp_id": 1220,
+    "full_name": "سپیده شریفی",
+    "department": "مالی",
+    "role": "employee",
+    "manager_id": 1018,
+    "leave_balance_days": 17,
+    "employment_status": "active",
+    "hire_date": "1403-10-22"
+  },
+  "1221": {
+    "emp_id": 1221,
+    "full_name": "بهاره ترابی",
+    "department": "منابع انسانی",
+    "role": "employee",
+    "manager_id": 1014,
+    "leave_balance_days": 22,
+    "employment_status": "active",
+    "hire_date": "1401-01-06"
+  },
+  "1222": {
+    "emp_id": 1222,
+    "full_name": "کاوه ترابی",
+    "department": "آی تی",
+    "role": "employee",
+    "manager_id": 1020,
+    "leave_balance_days": 0,
+    "employment_status": "active",
+    "hire_date": "1400-03-19"
+  },
+  "1223": {
+    "emp_id": 1223,
+    "full_name": "الهام حسینی",
+    "department": "تولید",
+    "role": "employee",
+    "manager_id": 1015,
+    "leave_balance_days": 20,
+    "employment_status": "active",
+    "hire_date": "1399-02-24"
+  },
+  "1224": {
+    "emp_id": 1224,
+    "full_name": "فاطمه نادری",
+    "department": "فروش",
+    "role": "employee",
+    "manager_id": 1011,
+    "leave_balance_days": 5,
+    "employment_status": "active",
+    "hire_date": "1401-05-24"
+  },
+  "1225": {
+    "emp_id": 1225,
+    "full_name": "سپیده مرادی",
+    "department": "خرید",
+    "role": "employee",
+    "manager_id": 1017,
+    "leave_balance_days": 1,
+    "employment_status": "active",
+    "hire_date": "1400-03-25"
+  },
+  "1226": {
+    "emp_id": 1226,
+    "full_name": "امیر موسوی",
+    "department": "مالی",
+    "role": "employee",
+    "manager_id": 1013,
+    "leave_balance_days": 13,
+    "employment_status": "active",
+    "hire_date": "1402-10-15"
+  },
+  "1227": {
+    "emp_id": 1227,
+    "full_name": "مسعود فرهادی",
+    "department": "منابع انسانی",
+    "role": "employee",
+    "manager_id": 1019,
+    "leave_balance_days": 3,
+    "employment_status": "active",
+    "hire_date": "1401-07-04"
+  },
+  "1228": {
+    "emp_id": 1228,
+    "full_name": "مینا باقری",
+    "department": "آی تی",
+    "role": "employee",
+    "manager_id": 1020,
+    "leave_balance_days": 9,
+    "employment_status": "active",
+    "hire_date": "1399-04-13"
+  },
+  "1229": {
+    "emp_id": 1229,
+    "full_name": "رضا رضایی",
+    "department": "تولید",
+    "role": "employee",
+    "manager_id": 1015,
+    "leave_balance_days": 6,
+    "employment_status": "active",
+    "hire_date": "1400-05-10"
+  },
+  "1230": {
+    "emp_id": 1230,
+    "full_name": "پویا رضایی",
+    "department": "فروش",
+    "role": "employee",
+    "manager_id": 1016,
+    "leave_balance_days": 13,
+    "employment_status": "active",
+    "hire_date": "1400-03-13"
+  },
+  "1231": {
+    "emp_id": 1231,
+    "full_name": "آزاده طاهری",
+    "department": "خرید",
+    "role": "employee",
+    "manager_id": 1012,
+    "leave_balance_days": 11,
+    "employment_status": "active",
+    "hire_date": "1399-07-28"
+  },
+  "1232": {
+    "emp_id": 1232,
+    "full_name": "شادی رضایی",
+    "department": "مالی",
+    "role": "employee",
+    "manager_id": 1013,
+    "leave_balance_days": 2,
+    "employment_status": "active",
+    "hire_date": "1401-10-14"
+  },
+  "1233": {
+    "emp_id": 1233,
+    "full_name": "نگار صادقی",
+    "department": "منابع انسانی",
+    "role": "employee",
+    "manager_id": 1019,
+    "leave_balance_days": 0,
+    "employment_status": "active",
+    "hire_date": "1401-03-26"
+  },
+  "1234": {
+    "emp_id": 1234,
+    "full_name": "زهرا حسینی",
+    "department": "آی تی",
+    "role": "employee",
+    "manager_id": 1020,
+    "leave_balance_days": 3,
+    "employment_status": "active",
+    "hire_date": "1400-07-19"
+  },
+  "1235": {
+    "emp_id": 1235,
+    "full_name": "سمیرا حسینی",
+    "department": "تولید",
+    "role": "employee",
+    "manager_id": 1010,
+    "leave_balance_days": 9,
+    "employment_status": "active",
+    "hire_date": "1404-06-08"
+  },
+  "1236": {
+    "emp_id": 1236,
+    "full_name": "کیانوش حسینی",
+    "department": "فروش",
+    "role": "employee",
+    "manager_id": 1016,
+    "leave_balance_days": 3,
+    "employment_status": "active",
+    "hire_date": "1403-09-07"
+  },
+  "1237": {
+    "emp_id": 1237,
+    "full_name": "مریم کبیری",
+    "department": "خرید",
+    "role": "employee",
+    "manager_id": 1017,
+    "leave_balance_days": 20,
+    "employment_status": "active",
+    "hire_date": "1400-04-04"
+  },
+  "1238": {
+    "emp_id": 1238,
+    "full_name": "احسان فرهادی",
+    "department": "مالی",
+    "role": "employee",
+    "manager_id": 1013,
+    "leave_balance_days": 4,
+    "employment_status": "active",
+    "hire_date": "1404-02-06"
+  },
+  "1239": {
+    "emp_id": 1239,
+    "full_name": "مهسا بهرامی",
+    "department": "منابع انسانی",
+    "role": "employee",
+    "manager_id": 1019,
+    "leave_balance_days": 18,
+    "employment_status": "active",
+    "hire_date": "1402-11-19"
+  },
+  "1240": {
+    "emp_id": 1240,
+    "full_name": "سارا کاظمی",
+    "department": "آی تی",
+    "role": "employee",
+    "manager_id": 1020,
+    "leave_balance_days": 15,
+    "employment_status": "active",
+    "hire_date": "1402-11-10"
+  },
+  "1241": {
+    "emp_id": 1241,
+    "full_name": "مینا محمدی",
+    "department": "تولید",
+    "role": "employee",
+    "manager_id": 1010,
+    "leave_balance_days": 2,
+    "employment_status": "active",
+    "hire_date": "1401-08-15"
+  },
+  "1242": {
+    "emp_id": 1242,
+    "full_name": "رضا نوری",
+    "department": "فروش",
+    "role": "employee",
+    "manager_id": 1011,
+    "leave_balance_days": 2,
+    "employment_status": "active",
+    "hire_date": "1404-02-20"
+  },
+  "1243": {
+    "emp_id": 1243,
+    "full_name": "مهسا اسدی",
+    "department": "خرید",
+    "role": "employee",
+    "manager_id": 1017,
+    "leave_balance_days": 23,
+    "employment_status": "active",
+    "hire_date": "1399-08-26"
+  },
+  "1244": {
+    "emp_id": 1244,
+    "full_name": "سارا مرادی",
+    "department": "مالی",
+    "role": "employee",
+    "manager_id": 1013,
+    "leave_balance_days": 4,
+    "employment_status": "active",
+    "hire_date": "1399-08-04"
+  },
+  "1245": {
+    "emp_id": 1245,
+    "full_name": "امیر قاسمی",
+    "department": "منابع انسانی",
+    "role": "employee",
+    "manager_id": 1019,
+    "leave_balance_days": 1,
+    "employment_status": "active",
+    "hire_date": "1400-12-15"
+  },
+  "1246": {
+    "emp_id": 1246,
+    "full_name": "سمیرا قاسمی",
+    "department": "آی تی",
+    "role": "employee",
+    "manager_id": 1020,
+    "leave_balance_days": 11,
+    "employment_status": "active",
+    "hire_date": "1401-05-13"
+  },
+  "1247": {
+    "emp_id": 1247,
+    "full_name": "نرگس امینی",
+    "department": "تولید",
+    "role": "employee",
+    "manager_id": 1010,
+    "leave_balance_days": 20,
+    "employment_status": "active",
+    "hire_date": "1404-06-03"
+  },
+  "1248": {
+    "emp_id": 1248,
+    "full_name": "سعید طاهری",
+    "department": "فروش",
+    "role": "employee",
+    "manager_id": 1016,
+    "leave_balance_days": 9,
+    "employment_status": "active",
+    "hire_date": "1401-12-28"
+  },
+  "1249": {
+    "emp_id": 1249,
+    "full_name": "نرگس حسینی",
+    "department": "خرید",
+    "role": "employee",
+    "manager_id": 1012,
+    "leave_balance_days": 4,
+    "employment_status": "active",
+    "hire_date": "1401-05-21"
+  },
+  "1250": {
+    "emp_id": 1250,
+    "full_name": "علی محمدی",
+    "department": "مالی",
+    "role": "employee",
+    "manager_id": 1018,
+    "leave_balance_days": 6,
+    "employment_status": "active",
+    "hire_date": "1403-05-01"
+  },
+  "1251": {
+    "emp_id": 1251,
+    "full_name": "نیما مرادی",
+    "department": "منابع انسانی",
+    "role": "employee",
+    "manager_id": 1019,
+    "leave_balance_days": 2,
+    "employment_status": "active",
+    "hire_date": "1401-09-13"
+  },
+  "1252": {
+    "emp_id": 1252,
+    "full_name": "نیما امینی",
+    "department": "آی تی",
+    "role": "employee",
+    "manager_id": 1020,
+    "leave_balance_days": 23,
+    "employment_status": "active",
+    "hire_date": "1404-09-03"
+  },
+  "1253": {
+    "emp_id": 1253,
+    "full_name": "شادی قاسمی",
+    "department": "تولید",
+    "role": "employee",
+    "manager_id": 1015,
+    "leave_balance_days": 11,
+    "employment_status": "active",
+    "hire_date": "1401-03-07"
+  },
+  "1254": {
+    "emp_id": 1254,
+    "full_name": "نیلوفر فرهادی",
+    "department": "فروش",
+    "role": "employee",
+    "manager_id": 1016,
+    "leave_balance_days": 4,
+    "employment_status": "active",
+    "hire_date": "1400-02-10"
+  },
+  "1255": {
+    "emp_id": 1255,
+    "full_name": "آزاده بهرامی",
+    "department": "خرید",
+    "role": "employee",
+    "manager_id": 1012,
+    "leave_balance_days": 23,
+    "employment_status": "active",
+    "hire_date": "1403-01-22"
+  },
+  "1256": {
+    "emp_id": 1256,
+    "full_name": "ترانه کاظمی",
+    "department": "مالی",
+    "role": "employee",
+    "manager_id": 1018,
+    "leave_balance_days": 4,
+    "employment_status": "active",
+    "hire_date": "1400-03-27"
+  },
+  "1257": {
+    "emp_id": 1257,
+    "full_name": "پریسا محمدی",
+    "department": "منابع انسانی",
+    "role": "employee",
+    "manager_id": 1014,
+    "leave_balance_days": 21,
+    "employment_status": "active",
+    "hire_date": "1404-04-15"
+  },
+  "1258": {
+    "emp_id": 1258,
+    "full_name": "پریسا شریفی",
+    "department": "آی تی",
+    "role": "employee",
+    "manager_id": 1020,
+    "leave_balance_days": 9,
+    "employment_status": "active",
+    "hire_date": "1402-04-12"
+  },
+  "1259": {
+    "emp_id": 1259,
+    "full_name": "سپیده جعفری",
+    "department": "تولید",
+    "role": "employee",
+    "manager_id": 1015,
+    "leave_balance_days": 9,
+    "employment_status": "active",
+    "hire_date": "1402-09-17"
+  },
+  "1260": {
+    "emp_id": 1260,
+    "full_name": "کیانوش نجفی",
+    "department": "فروش",
+    "role": "employee",
+    "manager_id": 1016,
+    "leave_balance_days": 19,
+    "employment_status": "active",
+    "hire_date": "1400-05-02"
+  },
+  "1261": {
+    "emp_id": 1261,
+    "full_name": "زهرا طاهری",
+    "department": "خرید",
+    "role": "employee",
+    "manager_id": 1017,
+    "leave_balance_days": 22,
+    "employment_status": "active",
+    "hire_date": "1403-02-10"
+  },
+  "1262": {
+    "emp_id": 1262,
+    "full_name": "کیانوش موسوی",
+    "department": "مالی",
+    "role": "employee",
+    "manager_id": 1013,
+    "leave_balance_days": 16,
+    "employment_status": "active",
+    "hire_date": "1400-07-03"
+  },
+  "1263": {
+    "emp_id": 1263,
+    "full_name": "پریسا حیدری",
+    "department": "منابع انسانی",
+    "role": "employee",
+    "manager_id": 1014,
+    "leave_balance_days": 0,
+    "employment_status": "active",
+    "hire_date": "1402-01-13"
+  },
+  "1264": {
+    "emp_id": 1264,
+    "full_name": "سینا سلیمانی",
+    "department": "آی تی",
+    "role": "employee",
+    "manager_id": 1020,
+    "leave_balance_days": 11,
+    "employment_status": "active",
+    "hire_date": "1400-01-11"
+  },
+  "1265": {
+    "emp_id": 1265,
+    "full_name": "نرگس اکبری",
+    "department": "تولید",
+    "role": "employee",
+    "manager_id": 1009,
+    "leave_balance_days": 1,
+    "employment_status": "active",
+    "hire_date": "1401-08-23"
+  },
+  "1266": {
+    "emp_id": 1266,
+    "full_name": "هدی جعفری",
+    "department": "فروش",
+    "role": "employee",
+    "manager_id": 1011,
+    "leave_balance_days": 2,
+    "employment_status": "active",
+    "hire_date": "1399-05-07"
+  },
+  "1267": {
+    "emp_id": 1267,
+    "full_name": "یلدا کبیری",
+    "department": "خرید",
+    "role": "employee",
+    "manager_id": 1012,
+    "leave_balance_days": 13,
+    "employment_status": "active",
+    "hire_date": "1399-05-08"
+  },
+  "1268": {
+    "emp_id": 1268,
+    "full_name": "پویا محمدی",
+    "department": "مالی",
+    "role": "employee",
+    "manager_id": 1018,
+    "leave_balance_days": 20,
+    "employment_status": "active",
+    "hire_date": "1403-08-03"
+  },
+  "1269": {
+    "emp_id": 1269,
+    "full_name": "نیلوفر مرادی",
+    "department": "منابع انسانی",
+    "role": "employee",
+    "manager_id": 1014,
+    "leave_balance_days": 20,
+    "employment_status": "active",
+    "hire_date": "1403-10-08"
+  },
+  "1270": {
+    "emp_id": 1270,
+    "full_name": "جواد نادری",
+    "department": "آی تی",
+    "role": "employee",
+    "manager_id": 1008,
+    "leave_balance_days": 11,
+    "employment_status": "inactive",
+    "hire_date": "1400-10-14"
+  },
+  "1271": {
+    "emp_id": 1271,
+    "full_name": "امیر قاسمی",
+    "department": "تولید",
+    "role": "employee",
+    "manager_id": 1009,
+    "leave_balance_days": 2,
+    "employment_status": "active",
+    "hire_date": "1403-09-17"
+  },
+  "1272": {
+    "emp_id": 1272,
+    "full_name": "فاطمه ملکی",
+    "department": "فروش",
+    "role": "employee",
+    "manager_id": 1011,
+    "leave_balance_days": 20,
+    "employment_status": "active",
+    "hire_date": "1402-06-09"
+  },
+  "1273": {
+    "emp_id": 1273,
+    "full_name": "مریم اکبری",
+    "department": "خرید",
+    "role": "employee",
+    "manager_id": 1012,
+    "leave_balance_days": 7,
+    "employment_status": "active",
+    "hire_date": "1404-11-21"
+  },
+  "1274": {
+    "emp_id": 1274,
+    "full_name": "مینا کبیری",
+    "department": "مالی",
+    "role": "employee",
+    "manager_id": 1013,
+    "leave_balance_days": 4,
+    "employment_status": "active",
+    "hire_date": "1399-06-18"
+  },
+  "1275": {
+    "emp_id": 1275,
+    "full_name": "آرش نجفی",
+    "department": "منابع انسانی",
+    "role": "employee",
+    "manager_id": 1019,
+    "leave_balance_days": 14,
+    "employment_status": "active",
+    "hire_date": "1404-08-21"
+  },
+  "1276": {
+    "emp_id": 1276,
+    "full_name": "نیما حسینی",
+    "department": "آی تی",
+    "role": "employee",
+    "manager_id": 1008,
+    "leave_balance_days": 14,
+    "employment_status": "active",
+    "hire_date": "1399-05-07"
+  },
+  "1277": {
+    "emp_id": 1277,
+    "full_name": "میلاد حیدری",
+    "department": "تولید",
+    "role": "employee",
+    "manager_id": 1009,
+    "leave_balance_days": 9,
+    "employment_status": "active",
+    "hire_date": "1403-07-27"
+  },
+  "1278": {
+    "emp_id": 1278,
+    "full_name": "احسان محمدی",
+    "department": "فروش",
+    "role": "employee",
+    "manager_id": 1016,
+    "leave_balance_days": 6,
+    "employment_status": "active",
+    "hire_date": "1401-06-28"
+  },
+  "1279": {
+    "emp_id": 1279,
+    "full_name": "نرگس موسوی",
+    "department": "خرید",
+    "role": "employee",
+    "manager_id": 1012,
+    "leave_balance_days": 11,
+    "employment_status": "active",
+    "hire_date": "1402-07-24"
+  },
+  "1280": {
+    "emp_id": 1280,
+    "full_name": "فاطمه احمدی",
+    "department": "مالی",
+    "role": "employee",
+    "manager_id": 1018,
+    "leave_balance_days": 15,
+    "employment_status": "active",
+    "hire_date": "1404-08-12"
+  },
+  "1281": {
+    "emp_id": 1281,
+    "full_name": "امیر کبیری",
+    "department": "منابع انسانی",
+    "role": "employee",
+    "manager_id": 1019,
+    "leave_balance_days": 13,
+    "employment_status": "active",
+    "hire_date": "1403-03-18"
+  },
+  "1282": {
+    "emp_id": 1282,
+    "full_name": "سارا کریمی",
+    "department": "آی تی",
+    "role": "employee",
+    "manager_id": 1020,
+    "leave_balance_days": 21,
+    "employment_status": "active",
+    "hire_date": "1401-05-15"
+  },
+  "1283": {
+    "emp_id": 1283,
+    "full_name": "شادی رحیمی",
+    "department": "تولید",
+    "role": "employee",
+    "manager_id": 1015,
+    "leave_balance_days": 11,
+    "employment_status": "active",
+    "hire_date": "1402-01-24"
+  },
+  "1284": {
+    "emp_id": 1284,
+    "full_name": "ترانه نادری",
+    "department": "فروش",
+    "role": "employee",
+    "manager_id": 1016,
+    "leave_balance_days": 1,
+    "employment_status": "active",
+    "hire_date": "1399-11-21"
+  },
+  "1285": {
+    "emp_id": 1285,
+    "full_name": "زهرا قاسمی",
+    "department": "خرید",
+    "role": "employee",
+    "manager_id": 1017,
+    "leave_balance_days": 21,
+    "employment_status": "active",
+    "hire_date": "1400-01-05"
+  },
+  "1286": {
+    "emp_id": 1286,
+    "full_name": "حسین کاظمی",
+    "department": "مالی",
+    "role": "employee",
+    "manager_id": 1018,
+    "leave_balance_days": 24,
+    "employment_status": "active",
+    "hire_date": "1404-06-12"
+  },
+  "1287": {
+    "emp_id": 1287,
+    "full_name": "سپیده محمدی",
+    "department": "منابع انسانی",
+    "role": "employee",
+    "manager_id": 1019,
+    "leave_balance_days": 21,
+    "employment_status": "active",
+    "hire_date": "1402-06-12"
+  },
+  "1288": {
+    "emp_id": 1288,
+    "full_name": "مهدی اسدی",
+    "department": "آی تی",
+    "role": "employee",
+    "manager_id": 1020,
+    "leave_balance_days": 11,
+    "employment_status": "active",
+    "hire_date": "1402-06-21"
+  },
+  "1289": {
+    "emp_id": 1289,
+    "full_name": "سینا کریمی",
+    "department": "تولید",
+    "role": "employee",
+    "manager_id": 1010,
+    "leave_balance_days": 5,
+    "employment_status": "inactive",
+    "hire_date": "1402-09-13"
+  },
+  "1290": {
+    "emp_id": 1290,
+    "full_name": "احسان بهرامی",
+    "department": "فروش",
+    "role": "employee",
+    "manager_id": 1011,
+    "leave_balance_days": 14,
+    "employment_status": "active",
+    "hire_date": "1400-10-10"
+  },
+  "1291": {
+    "emp_id": 1291,
+    "full_name": "میلاد کریمی",
+    "department": "خرید",
+    "role": "employee",
+    "manager_id": 1017,
+    "leave_balance_days": 2,
+    "employment_status": "active",
+    "hire_date": "1402-03-23"
+  },
+  "1292": {
+    "emp_id": 1292,
+    "full_name": "امیر اکبری",
+    "department": "مالی",
+    "role": "employee",
+    "manager_id": 1018,
+    "leave_balance_days": 10,
+    "employment_status": "active",
+    "hire_date": "1404-06-23"
+  },
+  "1293": {
+    "emp_id": 1293,
+    "full_name": "یلدا طاهری",
+    "department": "منابع انسانی",
+    "role": "employee",
+    "manager_id": 1014,
+    "leave_balance_days": 9,
+    "employment_status": "active",
+    "hire_date": "1400-12-23"
+  },
+  "1294": {
+    "emp_id": 1294,
+    "full_name": "زهرا قاسمی",
+    "department": "آی تی",
+    "role": "employee",
+    "manager_id": 1008,
+    "leave_balance_days": 6,
+    "employment_status": "active",
+    "hire_date": "1400-04-26"
+  },
+  "1295": {
+    "emp_id": 1295,
+    "full_name": "محمد نوری",
+    "department": "تولید",
+    "role": "employee",
+    "manager_id": 1010,
+    "leave_balance_days": 11,
+    "employment_status": "active",
+    "hire_date": "1402-09-05"
+  },
+  "1296": {
+    "emp_id": 1296,
+    "full_name": "مهدی صادقی",
+    "department": "فروش",
+    "role": "employee",
+    "manager_id": 1011,
+    "leave_balance_days": 22,
+    "employment_status": "active",
+    "hire_date": "1404-08-17"
+  },
+  "1297": {
+    "emp_id": 1297,
+    "full_name": "نگار نجفی",
+    "department": "خرید",
+    "role": "employee",
+    "manager_id": 1017,
+    "leave_balance_days": 4,
+    "employment_status": "active",
+    "hire_date": "1401-11-03"
+  },
+  "1298": {
+    "emp_id": 1298,
+    "full_name": "مهسا امینی",
+    "department": "مالی",
+    "role": "employee",
+    "manager_id": 1018,
+    "leave_balance_days": 4,
+    "employment_status": "active",
+    "hire_date": "1403-11-19"
+  },
+  "1299": {
+    "emp_id": 1299,
+    "full_name": "نیما نادری",
+    "department": "منابع انسانی",
+    "role": "employee",
+    "manager_id": 1014,
+    "leave_balance_days": 1,
+    "employment_status": "active",
+    "hire_date": "1399-09-05"
+  },
+  "1300": {
+    "emp_id": 1300,
+    "full_name": "کیانوش رحیمی",
+    "department": "آی تی",
+    "role": "employee",
+    "manager_id": 1020,
+    "leave_balance_days": 22,
+    "employment_status": "active",
+    "hire_date": "1400-06-17"
+  },
+  "1301": {
+    "emp_id": 1301,
+    "full_name": "امیر موسوی",
+    "department": "تولید",
+    "role": "employee",
+    "manager_id": 1010,
+    "leave_balance_days": 17,
+    "employment_status": "active",
+    "hire_date": "1401-03-21"
+  },
+  "1302": {
+    "emp_id": 1302,
+    "full_name": "ترانه طاهری",
+    "department": "فروش",
+    "role": "employee",
+    "manager_id": 1016,
+    "leave_balance_days": 20,
+    "employment_status": "active",
+    "hire_date": "1400-10-19"
+  },
+  "1303": {
+    "emp_id": 1303,
+    "full_name": "کیانوش امینی",
+    "department": "خرید",
+    "role": "employee",
+    "manager_id": 1012,
+    "leave_balance_days": 19,
+    "employment_status": "active",
+    "hire_date": "1401-10-02"
+  },
+  "1304": {
+    "emp_id": 1304,
+    "full_name": "امیر محمدی",
+    "department": "مالی",
+    "role": "employee",
+    "manager_id": 1013,
+    "leave_balance_days": 24,
+    "employment_status": "active",
+    "hire_date": "1403-05-21"
+  },
+  "1305": {
+    "emp_id": 1305,
+    "full_name": "سپیده نادری",
+    "department": "منابع انسانی",
+    "role": "employee",
+    "manager_id": 1014,
+    "leave_balance_days": 0,
+    "employment_status": "active",
+    "hire_date": "1402-11-18"
+  },
+  "1306": {
+    "emp_id": 1306,
+    "full_name": "کاوه باقری",
+    "department": "آی تی",
+    "role": "employee",
+    "manager_id": 1020,
+    "leave_balance_days": 21,
+    "employment_status": "active",
+    "hire_date": "1402-05-15"
+  },
+  "1307": {
+    "emp_id": 1307,
+    "full_name": "رضا رحیمی",
+    "department": "تولید",
+    "role": "employee",
+    "manager_id": 1009,
+    "leave_balance_days": 15,
+    "employment_status": "active",
+    "hire_date": "1402-04-11"
+  },
+  "1308": {
+    "emp_id": 1308,
+    "full_name": "سارا ملکی",
+    "department": "فروش",
+    "role": "employee",
+    "manager_id": 1011,
+    "leave_balance_days": 23,
+    "employment_status": "active",
+    "hire_date": "1401-07-05"
+  },
+  "1309": {
+    "emp_id": 1309,
+    "full_name": "آزاده طاهری",
+    "department": "خرید",
+    "role": "employee",
+    "manager_id": 1017,
+    "leave_balance_days": 7,
+    "employment_status": "active",
+    "hire_date": "1402-02-09"
+  },
+  "1310": {
+    "emp_id": 1310,
+    "full_name": "سینا کاظمی",
+    "department": "مالی",
+    "role": "employee",
+    "manager_id": 1018,
+    "leave_balance_days": 9,
+    "employment_status": "active",
+    "hire_date": "1402-10-14"
+  },
+  "1311": {
+    "emp_id": 1311,
+    "full_name": "کیانوش نجفی",
+    "department": "منابع انسانی",
+    "role": "employee",
+    "manager_id": 1014,
+    "leave_balance_days": 18,
+    "employment_status": "active",
+    "hire_date": "1404-06-07"
+  },
+  "1312": {
+    "emp_id": 1312,
+    "full_name": "نیلوفر قاسمی",
+    "department": "آی تی",
+    "role": "employee",
+    "manager_id": 1008,
+    "leave_balance_days": 9,
+    "employment_status": "active",
+    "hire_date": "1402-01-03"
+  },
+  "1313": {
+    "emp_id": 1313,
+    "full_name": "آزاده جعفری",
+    "department": "تولید",
+    "role": "employee",
+    "manager_id": 1010,
+    "leave_balance_days": 6,
+    "employment_status": "active",
+    "hire_date": "1403-06-02"
+  },
+  "1314": {
+    "emp_id": 1314,
+    "full_name": "جواد باقری",
+    "department": "فروش",
+    "role": "employee",
+    "manager_id": 1011,
+    "leave_balance_days": 20,
+    "employment_status": "active",
+    "hire_date": "1404-08-10"
+  },
+  "1315": {
+    "emp_id": 1315,
+    "full_name": "سعید نادری",
+    "department": "خرید",
+    "role": "employee",
+    "manager_id": 1012,
+    "leave_balance_days": 8,
+    "employment_status": "active",
+    "hire_date": "1404-06-25"
+  },
+  "1316": {
+    "emp_id": 1316,
+    "full_name": "زهرا محمدی",
+    "department": "مالی",
+    "role": "employee",
+    "manager_id": 1018,
+    "leave_balance_days": 18,
+    "employment_status": "active",
+    "hire_date": "1403-04-12"
+  },
+  "1317": {
+    "emp_id": 1317,
+    "full_name": "مهدی سلیمانی",
+    "department": "منابع انسانی",
+    "role": "employee",
+    "manager_id": 1019,
+    "leave_balance_days": 24,
+    "employment_status": "active",
+    "hire_date": "1403-05-27"
+  },
+  "1318": {
+    "emp_id": 1318,
+    "full_name": "نیما کریمی",
+    "department": "آی تی",
+    "role": "employee",
+    "manager_id": 1008,
+    "leave_balance_days": 10,
+    "employment_status": "active",
+    "hire_date": "1403-06-25"
+  },
+  "1319": {
+    "emp_id": 1319,
+    "full_name": "میلاد مرادی",
+    "department": "تولید",
+    "role": "employee",
+    "manager_id": 1009,
+    "leave_balance_days": 16,
+    "employment_status": "active",
+    "hire_date": "1399-01-02"
+  },
+  "1320": {
+    "emp_id": 1320,
+    "full_name": "نرگس اکبری",
+    "department": "فروش",
+    "role": "employee",
+    "manager_id": 1011,
+    "leave_balance_days": 14,
+    "employment_status": "active",
+    "hire_date": "1400-10-17"
+  },
+  "1321": {
+    "emp_id": 1321,
+    "full_name": "سارا ترابی",
+    "department": "خرید",
+    "role": "employee",
+    "manager_id": 1012,
+    "leave_balance_days": 5,
+    "employment_status": "active",
+    "hire_date": "1402-10-24"
+  },
+  "1322": {
+    "emp_id": 1322,
+    "full_name": "مینا احمدی",
+    "department": "مالی",
+    "role": "employee",
+    "manager_id": 1018,
+    "leave_balance_days": 16,
+    "employment_status": "active",
+    "hire_date": "1403-08-23"
+  },
+  "1323": {
+    "emp_id": 1323,
+    "full_name": "هدی نجفی",
+    "department": "منابع انسانی",
+    "role": "employee",
+    "manager_id": 1019,
+    "leave_balance_days": 10,
+    "employment_status": "inactive",
+    "hire_date": "1404-02-14"
+  },
+  "1324": {
+    "emp_id": 1324,
+    "full_name": "محمد مرادی",
+    "department": "آی تی",
+    "role": "employee",
+    "manager_id": 1020,
+    "leave_balance_days": 20,
+    "employment_status": "active",
+    "hire_date": "1403-10-08"
+  },
+  "1325": {
+    "emp_id": 1325,
+    "full_name": "رضا اسدی",
+    "department": "تولید",
+    "role": "employee",
+    "manager_id": 1015,
+    "leave_balance_days": 16,
+    "employment_status": "active",
+    "hire_date": "1404-12-20"
+  },
+  "1326": {
+    "emp_id": 1326,
+    "full_name": "حامد نجفی",
+    "department": "فروش",
+    "role": "employee",
+    "manager_id": 1016,
+    "leave_balance_days": 1,
+    "employment_status": "active",
+    "hire_date": "1403-12-04"
+  },
+  "1327": {
+    "emp_id": 1327,
+    "full_name": "محمد جعفری",
+    "department": "خرید",
+    "role": "employee",
+    "manager_id": 1012,
+    "leave_balance_days": 4,
+    "employment_status": "active",
+    "hire_date": "1402-12-07"
+  },
+  "1328": {
+    "emp_id": 1328,
+    "full_name": "آزاده بهرامی",
+    "department": "مالی",
+    "role": "employee",
+    "manager_id": 1018,
+    "leave_balance_days": 15,
+    "employment_status": "active",
+    "hire_date": "1404-12-02"
+  },
+  "1329": {
+    "emp_id": 1329,
+    "full_name": "سمیرا فرهادی",
+    "department": "منابع انسانی",
+    "role": "employee",
+    "manager_id": 1014,
+    "leave_balance_days": 21,
+    "employment_status": "active",
+    "hire_date": "1402-09-13"
+  },
+  "1330": {
+    "emp_id": 1330,
+    "full_name": "آرش جعفری",
+    "department": "آی تی",
+    "role": "employee",
+    "manager_id": 1020,
+    "leave_balance_days": 10,
+    "employment_status": "active",
+    "hire_date": "1403-06-22"
+  },
+  "1331": {
+    "emp_id": 1331,
+    "full_name": "احسان مرادی",
+    "department": "تولید",
+    "role": "employee",
+    "manager_id": 1015,
+    "leave_balance_days": 7,
+    "employment_status": "active",
+    "hire_date": "1401-09-10"
+  },
+  "1332": {
+    "emp_id": 1332,
+    "full_name": "کاوه بهرامی",
+    "department": "فروش",
+    "role": "employee",
+    "manager_id": 1011,
+    "leave_balance_days": 6,
+    "employment_status": "active",
+    "hire_date": "1404-12-16"
+  },
+  "1333": {
+    "emp_id": 1333,
+    "full_name": "هدی نوری",
+    "department": "خرید",
+    "role": "employee",
+    "manager_id": 1017,
+    "leave_balance_days": 23,
+    "employment_status": "active",
+    "hire_date": "1401-05-04"
+  },
+  "1334": {
+    "emp_id": 1334,
+    "full_name": "الهام نجفی",
+    "department": "مالی",
+    "role": "employee",
+    "manager_id": 1018,
+    "leave_balance_days": 24,
+    "employment_status": "active",
+    "hire_date": "1400-05-02"
+  },
+  "1335": {
+    "emp_id": 1335,
+    "full_name": "امیر نوری",
+    "department": "منابع انسانی",
+    "role": "employee",
+    "manager_id": 1019,
+    "leave_balance_days": 20,
+    "employment_status": "active",
+    "hire_date": "1401-12-16"
+  },
+  "1336": {
+    "emp_id": 1336,
+    "full_name": "میلاد نجفی",
+    "department": "آی تی",
+    "role": "employee",
+    "manager_id": 1008,
+    "leave_balance_days": 17,
+    "employment_status": "active",
+    "hire_date": "1404-05-05"
+  },
+  "1337": {
+    "emp_id": 1337,
+    "full_name": "ترانه کبیری",
+    "department": "تولید",
+    "role": "employee",
+    "manager_id": 1009,
+    "leave_balance_days": 7,
+    "employment_status": "active",
+    "hire_date": "1399-11-17"
+  },
+  "1338": {
+    "emp_id": 1338,
+    "full_name": "بهرام محمدی",
+    "department": "فروش",
+    "role": "employee",
+    "manager_id": 1011,
+    "leave_balance_days": 10,
+    "employment_status": "active",
+    "hire_date": "1404-08-04"
+  },
+  "1339": {
+    "emp_id": 1339,
+    "full_name": "علی طاهری",
+    "department": "خرید",
+    "role": "employee",
+    "manager_id": 1012,
+    "leave_balance_days": 5,
+    "employment_status": "active",
+    "hire_date": "1402-11-16"
+  },
+  "1340": {
+    "emp_id": 1340,
+    "full_name": "میلاد بهرامی",
+    "department": "مالی",
+    "role": "employee",
+    "manager_id": 1018,
+    "leave_balance_days": 10,
+    "employment_status": "active",
+    "hire_date": "1401-11-02"
+  },
+  "1341": {
+    "emp_id": 1341,
+    "full_name": "سپیده شریفی",
+    "department": "منابع انسانی",
+    "role": "employee",
+    "manager_id": 1014,
+    "leave_balance_days": 23,
+    "employment_status": "active",
+    "hire_date": "1399-03-14"
+  },
+  "1342": {
+    "emp_id": 1342,
+    "full_name": "حسین نجفی",
+    "department": "آی تی",
+    "role": "employee",
+    "manager_id": 1008,
+    "leave_balance_days": 15,
+    "employment_status": "active",
+    "hire_date": "1400-12-28"
+  },
+  "1343": {
+    "emp_id": 1343,
+    "full_name": "حسین رضایی",
+    "department": "تولید",
+    "role": "employee",
+    "manager_id": 1010,
+    "leave_balance_days": 19,
+    "employment_status": "active",
+    "hire_date": "1399-06-10"
+  },
+  "1344": {
+    "emp_id": 1344,
+    "full_name": "نازنین قاسمی",
+    "department": "فروش",
+    "role": "employee",
+    "manager_id": 1016,
+    "leave_balance_days": 4,
+    "employment_status": "active",
+    "hire_date": "1403-08-09"
+  },
+  "1345": {
+    "emp_id": 1345,
+    "full_name": "پویا احمدی",
+    "department": "خرید",
+    "role": "employee",
+    "manager_id": 1012,
+    "leave_balance_days": 14,
+    "employment_status": "active",
+    "hire_date": "1404-05-23"
+  },
+  "1346": {
+    "emp_id": 1346,
+    "full_name": "علی کبیری",
+    "department": "مالی",
+    "role": "employee",
+    "manager_id": 1013,
+    "leave_balance_days": 9,
+    "employment_status": "active",
+    "hire_date": "1403-11-25"
+  },
+  "1347": {
+    "emp_id": 1347,
+    "full_name": "آرش مرادی",
+    "department": "منابع انسانی",
+    "role": "employee",
+    "manager_id": 1014,
+    "leave_balance_days": 12,
+    "employment_status": "active",
+    "hire_date": "1402-09-11"
+  },
+  "1348": {
+    "emp_id": 1348,
+    "full_name": "الهام امینی",
+    "department": "آی تی",
+    "role": "employee",
+    "manager_id": 1008,
+    "leave_balance_days": 4,
+    "employment_status": "active",
+    "hire_date": "1402-06-08"
+  },
+  "1349": {
+    "emp_id": 1349,
+    "full_name": "احسان سلیمانی",
+    "department": "تولید",
+    "role": "employee",
+    "manager_id": 1009,
+    "leave_balance_days": 24,
+    "employment_status": "active",
+    "hire_date": "1401-06-10"
+  },
+  "1350": {
+    "emp_id": 1350,
+    "full_name": "احسان عزیزی",
+    "department": "فروش",
+    "role": "employee",
+    "manager_id": 1011,
+    "leave_balance_days": 7,
+    "employment_status": "active",
+    "hire_date": "1399-11-04"
+  },
+  "1351": {
+    "emp_id": 1351,
+    "full_name": "کاوه رحیمی",
+    "department": "خرید",
+    "role": "employee",
+    "manager_id": 1017,
+    "leave_balance_days": 16,
+    "employment_status": "active",
+    "hire_date": "1404-05-23"
+  },
+  "1352": {
+    "emp_id": 1352,
+    "full_name": "جواد نوری",
+    "department": "مالی",
+    "role": "employee",
+    "manager_id": 1013,
+    "leave_balance_days": 7,
+    "employment_status": "active",
+    "hire_date": "1400-08-05"
+  },
+  "1353": {
+    "emp_id": 1353,
+    "full_name": "بهاره نوری",
+    "department": "منابع انسانی",
+    "role": "employee",
+    "manager_id": 1019,
+    "leave_balance_days": 17,
+    "employment_status": "active",
+    "hire_date": "1402-09-26"
+  },
+  "1354": {
+    "emp_id": 1354,
+    "full_name": "سینا امینی",
+    "department": "آی تی",
+    "role": "employee",
+    "manager_id": 1008,
+    "leave_balance_days": 2,
+    "employment_status": "active",
+    "hire_date": "1403-08-17"
+  },
+  "1355": {
+    "emp_id": 1355,
+    "full_name": "زهرا حسینی",
+    "department": "تولید",
+    "role": "employee",
+    "manager_id": 1015,
+    "leave_balance_days": 3,
+    "employment_status": "active",
+    "hire_date": "1399-09-17"
+  },
+  "1356": {
+    "emp_id": 1356,
+    "full_name": "سپیده طاهری",
+    "department": "فروش",
+    "role": "employee",
+    "manager_id": 1011,
+    "leave_balance_days": 10,
+    "employment_status": "active",
+    "hire_date": "1403-08-04"
+  },
+  "1357": {
+    "emp_id": 1357,
+    "full_name": "مینا باقری",
+    "department": "خرید",
+    "role": "employee",
+    "manager_id": 1012,
+    "leave_balance_days": 16,
+    "employment_status": "active",
+    "hire_date": "1402-01-15"
+  },
+  "1358": {
+    "emp_id": 1358,
+    "full_name": "آزاده نادری",
+    "department": "مالی",
+    "role": "employee",
+    "manager_id": 1013,
+    "leave_balance_days": 1,
+    "employment_status": "active",
+    "hire_date": "1403-08-22"
+  },
+  "1359": {
+    "emp_id": 1359,
+    "full_name": "محمد سلیمانی",
+    "department": "منابع انسانی",
+    "role": "employee",
+    "manager_id": 1019,
+    "leave_balance_days": 0,
+    "employment_status": "active",
+    "hire_date": "1404-04-19"
+  },
+  "1360": {
+    "emp_id": 1360,
+    "full_name": "حسین نادری",
+    "department": "آی تی",
+    "role": "employee",
+    "manager_id": 1008,
+    "leave_balance_days": 2,
+    "employment_status": "active",
+    "hire_date": "1403-01-03"
+  },
+  "1361": {
+    "emp_id": 1361,
+    "full_name": "حسین صادقی",
+    "department": "تولید",
+    "role": "employee",
+    "manager_id": 1010,
+    "leave_balance_days": 24,
+    "employment_status": "active",
+    "hire_date": "1400-11-24"
+  },
+  "1362": {
+    "emp_id": 1362,
+    "full_name": "زهرا حیدری",
+    "department": "فروش",
+    "role": "employee",
+    "manager_id": 1016,
+    "leave_balance_days": 12,
+    "employment_status": "active",
+    "hire_date": "1402-02-22"
+  },
+  "1363": {
+    "emp_id": 1363,
+    "full_name": "مریم کریمی",
+    "department": "خرید",
+    "role": "employee",
+    "manager_id": 1012,
+    "leave_balance_days": 17,
+    "employment_status": "active",
+    "hire_date": "1402-09-05"
+  },
+  "1364": {
+    "emp_id": 1364,
+    "full_name": "علی بهرامی",
+    "department": "مالی",
+    "role": "employee",
+    "manager_id": 1013,
+    "leave_balance_days": 9,
+    "employment_status": "inactive",
+    "hire_date": "1402-11-24"
+  },
+  "1365": {
+    "emp_id": 1365,
+    "full_name": "نازنین سلیمانی",
+    "department": "منابع انسانی",
+    "role": "employee",
+    "manager_id": 1019,
+    "leave_balance_days": 7,
+    "employment_status": "active",
+    "hire_date": "1402-06-05"
+  },
+  "1366": {
+    "emp_id": 1366,
+    "full_name": "میلاد ترابی",
+    "department": "آی تی",
+    "role": "employee",
+    "manager_id": 1020,
+    "leave_balance_days": 24,
+    "employment_status": "active",
+    "hire_date": "1399-01-26"
+  },
+  "1367": {
+    "emp_id": 1367,
+    "full_name": "نگار مرادی",
+    "department": "تولید",
+    "role": "employee",
+    "manager_id": 1015,
+    "leave_balance_days": 0,
+    "employment_status": "active",
+    "hire_date": "1400-04-03"
+  },
+  "1368": {
+    "emp_id": 1368,
+    "full_name": "بهاره محمدی",
+    "department": "فروش",
+    "role": "employee",
+    "manager_id": 1011,
+    "leave_balance_days": 21,
+    "employment_status": "active",
+    "hire_date": "1404-01-08"
+  },
+  "1369": {
+    "emp_id": 1369,
+    "full_name": "الهام جعفری",
+    "department": "خرید",
+    "role": "employee",
+    "manager_id": 1012,
+    "leave_balance_days": 6,
+    "employment_status": "active",
+    "hire_date": "1399-03-17"
+  },
+  "1370": {
+    "emp_id": 1370,
+    "full_name": "بهرام نجفی",
+    "department": "مالی",
+    "role": "employee",
+    "manager_id": 1018,
+    "leave_balance_days": 18,
+    "employment_status": "active",
+    "hire_date": "1401-10-20"
+  },
+  "1371": {
+    "emp_id": 1371,
+    "full_name": "سینا صادقی",
+    "department": "منابع انسانی",
+    "role": "employee",
+    "manager_id": 1019,
+    "leave_balance_days": 21,
+    "employment_status": "active",
+    "hire_date": "1403-04-14"
+  },
+  "1372": {
+    "emp_id": 1372,
+    "full_name": "مسعود محمدی",
+    "department": "آی تی",
+    "role": "employee",
+    "manager_id": 1020,
+    "leave_balance_days": 18,
+    "employment_status": "active",
+    "hire_date": "1404-03-21"
+  },
+  "1373": {
+    "emp_id": 1373,
+    "full_name": "شادی طاهری",
+    "department": "تولید",
+    "role": "employee",
+    "manager_id": 1015,
+    "leave_balance_days": 11,
+    "employment_status": "active",
+    "hire_date": "1404-11-13"
+  },
+  "1374": {
+    "emp_id": 1374,
+    "full_name": "نگار نادری",
+    "department": "فروش",
+    "role": "employee",
+    "manager_id": 1016,
+    "leave_balance_days": 12,
+    "employment_status": "active",
+    "hire_date": "1400-09-16"
+  },
+  "1375": {
+    "emp_id": 1375,
+    "full_name": "بهرام صادقی",
+    "department": "خرید",
+    "role": "employee",
+    "manager_id": 1012,
+    "leave_balance_days": 4,
+    "employment_status": "active",
+    "hire_date": "1402-01-18"
+  },
+  "1376": {
+    "emp_id": 1376,
+    "full_name": "نگار طاهری",
+    "department": "مالی",
+    "role": "employee",
+    "manager_id": 1018,
+    "leave_balance_days": 12,
+    "employment_status": "active",
+    "hire_date": "1400-05-07"
+  },
+  "1377": {
+    "emp_id": 1377,
+    "full_name": "امیر ترابی",
+    "department": "منابع انسانی",
+    "role": "employee",
+    "manager_id": 1019,
+    "leave_balance_days": 11,
+    "employment_status": "active",
+    "hire_date": "1399-09-24"
+  },
+  "1378": {
+    "emp_id": 1378,
+    "full_name": "رضا موسوی",
+    "department": "آی تی",
+    "role": "employee",
+    "manager_id": 1008,
+    "leave_balance_days": 19,
+    "employment_status": "active",
+    "hire_date": "1403-01-28"
+  },
+  "1379": {
+    "emp_id": 1379,
+    "full_name": "میلاد اکبری",
+    "department": "تولید",
+    "role": "employee",
+    "manager_id": 1009,
+    "leave_balance_days": 23,
+    "employment_status": "active",
+    "hire_date": "1404-09-07"
+  },
+  "1380": {
+    "emp_id": 1380,
+    "full_name": "فرهاد ملکی",
+    "department": "فروش",
+    "role": "employee",
+    "manager_id": 1016,
+    "leave_balance_days": 9,
+    "employment_status": "active",
+    "hire_date": "1399-04-07"
+  },
+  "1381": {
+    "emp_id": 1381,
+    "full_name": "هدی ترابی",
+    "department": "خرید",
+    "role": "employee",
+    "manager_id": 1012,
+    "leave_balance_days": 19,
+    "employment_status": "active",
+    "hire_date": "1404-04-13"
+  },
+  "1382": {
+    "emp_id": 1382,
+    "full_name": "یلدا احمدی",
+    "department": "مالی",
+    "role": "employee",
+    "manager_id": 1013,
+    "leave_balance_days": 12,
+    "employment_status": "active",
+    "hire_date": "1402-09-21"
+  },
+  "1383": {
+    "emp_id": 1383,
+    "full_name": "کاوه موسوی",
+    "department": "منابع انسانی",
+    "role": "employee",
+    "manager_id": 1019,
+    "leave_balance_days": 15,
+    "employment_status": "active",
+    "hire_date": "1402-02-26"
+  },
+  "1384": {
+    "emp_id": 1384,
+    "full_name": "سارا ترابی",
+    "department": "آی تی",
+    "role": "employee",
+    "manager_id": 1020,
+    "leave_balance_days": 10,
+    "employment_status": "active",
+    "hire_date": "1402-01-19"
+  },
+  "1385": {
+    "emp_id": 1385,
+    "full_name": "حامد رضایی",
+    "department": "تولید",
+    "role": "employee",
+    "manager_id": 1009,
+    "leave_balance_days": 18,
+    "employment_status": "active",
+    "hire_date": "1403-12-14"
+  },
+  "1386": {
+    "emp_id": 1386,
+    "full_name": "حامد فرهادی",
+    "department": "فروش",
+    "role": "employee",
+    "manager_id": 1016,
+    "leave_balance_days": 12,
+    "employment_status": "active",
+    "hire_date": "1403-04-16"
+  },
+  "1387": {
+    "emp_id": 1387,
+    "full_name": "احسان بهرامی",
+    "department": "خرید",
+    "role": "employee",
+    "manager_id": 1017,
+    "leave_balance_days": 23,
+    "employment_status": "active",
+    "hire_date": "1404-12-16"
+  },
+  "1388": {
+    "emp_id": 1388,
+    "full_name": "کیانوش کبیری",
+    "department": "مالی",
+    "role": "employee",
+    "manager_id": 1018,
+    "leave_balance_days": 5,
+    "employment_status": "active",
+    "hire_date": "1400-12-18"
+  },
+  "1389": {
+    "emp_id": 1389,
+    "full_name": "آرش ترابی",
+    "department": "منابع انسانی",
+    "role": "employee",
+    "manager_id": 1019,
+    "leave_balance_days": 20,
+    "employment_status": "active",
+    "hire_date": "1399-09-02"
+  },
+  "1390": {
+    "emp_id": 1390,
+    "full_name": "رضا بهرامی",
+    "department": "آی تی",
+    "role": "employee",
+    "manager_id": 1008,
+    "leave_balance_days": 4,
+    "employment_status": "inactive",
+    "hire_date": "1404-04-03"
+  },
+  "1391": {
+    "emp_id": 1391,
+    "full_name": "حامد رضایی",
+    "department": "تولید",
+    "role": "employee",
+    "manager_id": 1015,
+    "leave_balance_days": 14,
+    "employment_status": "active",
+    "hire_date": "1401-01-20"
+  },
+  "1392": {
+    "emp_id": 1392,
+    "full_name": "نیلوفر رضایی",
+    "department": "فروش",
+    "role": "employee",
+    "manager_id": 1016,
+    "leave_balance_days": 17,
+    "employment_status": "inactive",
+    "hire_date": "1402-01-01"
+  },
+  "1393": {
+    "emp_id": 1393,
+    "full_name": "نازنین صادقی",
+    "department": "خرید",
+    "role": "employee",
+    "manager_id": 1017,
+    "leave_balance_days": 22,
+    "employment_status": "inactive",
+    "hire_date": "1404-07-26"
+  },
+  "1394": {
+    "emp_id": 1394,
+    "full_name": "سعید ترابی",
+    "department": "مالی",
+    "role": "employee",
+    "manager_id": 1013,
+    "leave_balance_days": 4,
+    "employment_status": "active",
+    "hire_date": "1400-04-20"
+  },
+  "1395": {
+    "emp_id": 1395,
+    "full_name": "مریم موسوی",
+    "department": "منابع انسانی",
+    "role": "employee",
+    "manager_id": 1019,
+    "leave_balance_days": 2,
+    "employment_status": "active",
+    "hire_date": "1401-07-15"
+  },
+  "1396": {
+    "emp_id": 1396,
+    "full_name": "بهرام صادقی",
+    "department": "آی تی",
+    "role": "employee",
+    "manager_id": 1008,
+    "leave_balance_days": 2,
+    "employment_status": "active",
+    "hire_date": "1404-11-25"
+  },
+  "1397": {
+    "emp_id": 1397,
+    "full_name": "امیر سلیمانی",
+    "department": "تولید",
+    "role": "employee",
+    "manager_id": 1009,
+    "leave_balance_days": 17,
+    "employment_status": "active",
+    "hire_date": "1402-01-21"
+  },
+  "1398": {
+    "emp_id": 1398,
+    "full_name": "کیانوش حسینی",
+    "department": "فروش",
+    "role": "employee",
+    "manager_id": 1011,
+    "leave_balance_days": 13,
+    "employment_status": "active",
+    "hire_date": "1404-06-19"
+  },
+  "1399": {
+    "emp_id": 1399,
+    "full_name": "سمیرا ترابی",
+    "department": "خرید",
+    "role": "employee",
+    "manager_id": 1012,
+    "leave_balance_days": 6,
+    "employment_status": "active",
+    "hire_date": "1404-10-16"
+  },
+  "1400": {
+    "emp_id": 1400,
+    "full_name": "حسین ترابی",
+    "department": "مالی",
+    "role": "employee",
+    "manager_id": 1018,
+    "leave_balance_days": 8,
+    "employment_status": "active",
+    "hire_date": "1403-10-22"
+  },
+  "1401": {
+    "emp_id": 1401,
+    "full_name": "آرش ترابی",
+    "department": "منابع انسانی",
+    "role": "employee",
+    "manager_id": 1014,
+    "leave_balance_days": 0,
+    "employment_status": "active",
+    "hire_date": "1400-10-05"
+  },
+  "1402": {
+    "emp_id": 1402,
+    "full_name": "مهدی صادقی",
+    "department": "آی تی",
+    "role": "employee",
+    "manager_id": 1020,
+    "leave_balance_days": 7,
+    "employment_status": "active",
+    "hire_date": "1403-07-22"
+  },
+  "1403": {
+    "emp_id": 1403,
+    "full_name": "نرگس سلیمانی",
+    "department": "تولید",
+    "role": "employee",
+    "manager_id": 1015,
+    "leave_balance_days": 4,
+    "employment_status": "active",
+    "hire_date": "1404-12-03"
+  },
+  "1404": {
+    "emp_id": 1404,
+    "full_name": "رضا کریمی",
+    "department": "فروش",
+    "role": "employee",
+    "manager_id": 1016,
+    "leave_balance_days": 2,
+    "employment_status": "active",
+    "hire_date": "1401-10-25"
+  },
+  "1405": {
+    "emp_id": 1405,
+    "full_name": "سارا رضایی",
+    "department": "خرید",
+    "role": "employee",
+    "manager_id": 1017,
+    "leave_balance_days": 14,
+    "employment_status": "active",
+    "hire_date": "1402-04-12"
+  },
+  "1406": {
+    "emp_id": 1406,
+    "full_name": "شادی رحیمی",
+    "department": "مالی",
+    "role": "employee",
+    "manager_id": 1018,
+    "leave_balance_days": 21,
+    "employment_status": "active",
+    "hire_date": "1402-02-25"
+  },
+  "1407": {
+    "emp_id": 1407,
+    "full_name": "سینا زارع",
+    "department": "منابع انسانی",
+    "role": "employee",
+    "manager_id": 1019,
+    "leave_balance_days": 8,
+    "employment_status": "active",
+    "hire_date": "1400-07-23"
+  },
+  "1408": {
+    "emp_id": 1408,
+    "full_name": "فاطمه احمدی",
+    "department": "آی تی",
+    "role": "employee",
+    "manager_id": 1008,
+    "leave_balance_days": 2,
+    "employment_status": "active",
+    "hire_date": "1399-05-15"
+  },
+  "1409": {
+    "emp_id": 1409,
+    "full_name": "مسعود کریمی",
+    "department": "تولید",
+    "role": "employee",
+    "manager_id": 1010,
+    "leave_balance_days": 5,
+    "employment_status": "active",
+    "hire_date": "1402-08-18"
+  },
+  "1410": {
+    "emp_id": 1410,
+    "full_name": "سعید رضایی",
+    "department": "فروش",
+    "role": "employee",
+    "manager_id": 1016,
+    "leave_balance_days": 17,
+    "employment_status": "active",
+    "hire_date": "1399-10-20"
+  },
+  "1411": {
+    "emp_id": 1411,
+    "full_name": "فاطمه رضایی",
+    "department": "خرید",
+    "role": "employee",
+    "manager_id": 1017,
+    "leave_balance_days": 12,
+    "employment_status": "active",
+    "hire_date": "1399-12-18"
+  },
+  "1412": {
+    "emp_id": 1412,
+    "full_name": "سپیده قاسمی",
+    "department": "مالی",
+    "role": "employee",
+    "manager_id": 1013,
+    "leave_balance_days": 12,
+    "employment_status": "active",
+    "hire_date": "1400-03-09"
+  },
+  "1413": {
+    "emp_id": 1413,
+    "full_name": "مسعود باقری",
+    "department": "منابع انسانی",
+    "role": "employee",
+    "manager_id": 1019,
+    "leave_balance_days": 5,
+    "employment_status": "active",
+    "hire_date": "1402-05-14"
+  },
+  "1414": {
+    "emp_id": 1414,
+    "full_name": "هدی اکبری",
+    "department": "آی تی",
+    "role": "employee",
+    "manager_id": 1020,
+    "leave_balance_days": 8,
+    "employment_status": "active",
+    "hire_date": "1400-12-21"
+  },
+  "1415": {
+    "emp_id": 1415,
+    "full_name": "بهاره مرادی",
+    "department": "تولید",
+    "role": "employee",
+    "manager_id": 1010,
+    "leave_balance_days": 3,
+    "employment_status": "active",
+    "hire_date": "1400-05-01"
+  },
+  "1416": {
+    "emp_id": 1416,
+    "full_name": "نرگس نجفی",
+    "department": "فروش",
+    "role": "employee",
+    "manager_id": 1016,
+    "leave_balance_days": 10,
+    "employment_status": "active",
+    "hire_date": "1402-06-14"
+  },
+  "1417": {
+    "emp_id": 1417,
+    "full_name": "کاوه احمدی",
+    "department": "خرید",
+    "role": "employee",
+    "manager_id": 1012,
+    "leave_balance_days": 22,
+    "employment_status": "active",
+    "hire_date": "1400-08-11"
+  },
+  "1418": {
+    "emp_id": 1418,
+    "full_name": "الهام احمدی",
+    "department": "مالی",
+    "role": "employee",
+    "manager_id": 1013,
+    "leave_balance_days": 22,
+    "employment_status": "active",
+    "hire_date": "1404-08-19"
+  },
+  "1419": {
+    "emp_id": 1419,
+    "full_name": "سارا سلیمانی",
+    "department": "منابع انسانی",
+    "role": "employee",
+    "manager_id": 1014,
+    "leave_balance_days": 12,
+    "employment_status": "active",
+    "hire_date": "1401-02-19"
+  },
+  "1420": {
+    "emp_id": 1420,
+    "full_name": "مینا طاهری",
+    "department": "آی تی",
+    "role": "employee",
+    "manager_id": 1008,
+    "leave_balance_days": 24,
+    "employment_status": "active",
+    "hire_date": "1403-01-24"
+  },
+  "1421": {
+    "emp_id": 1421,
+    "full_name": "فرهاد جعفری",
+    "department": "تولید",
+    "role": "employee",
+    "manager_id": 1010,
+    "leave_balance_days": 22,
+    "employment_status": "active",
+    "hire_date": "1399-07-22"
+  },
+  "1422": {
+    "emp_id": 1422,
+    "full_name": "نیما عزیزی",
+    "department": "فروش",
+    "role": "employee",
+    "manager_id": 1016,
+    "leave_balance_days": 8,
+    "employment_status": "active",
+    "hire_date": "1404-03-23"
+  },
+  "1423": {
+    "emp_id": 1423,
+    "full_name": "فاطمه حسینی",
+    "department": "خرید",
+    "role": "employee",
+    "manager_id": 1017,
+    "leave_balance_days": 19,
+    "employment_status": "active",
+    "hire_date": "1402-10-13"
+  },
+  "1424": {
+    "emp_id": 1424,
+    "full_name": "نازنین محمدی",
+    "department": "مالی",
+    "role": "employee",
+    "manager_id": 1018,
+    "leave_balance_days": 11,
+    "employment_status": "active",
+    "hire_date": "1404-09-20"
+  },
+  "1425": {
+    "emp_id": 1425,
+    "full_name": "سعید بهرامی",
+    "department": "منابع انسانی",
+    "role": "employee",
+    "manager_id": 1014,
+    "leave_balance_days": 21,
+    "employment_status": "active",
+    "hire_date": "1401-03-21"
+  },
+  "1426": {
+    "emp_id": 1426,
+    "full_name": "سپیده عزیزی",
+    "department": "آی تی",
+    "role": "employee",
+    "manager_id": 1008,
+    "leave_balance_days": 12,
+    "employment_status": "active",
+    "hire_date": "1401-07-04"
+  },
+  "1427": {
+    "emp_id": 1427,
+    "full_name": "سعید موسوی",
+    "department": "تولید",
+    "role": "employee",
+    "manager_id": 1009,
+    "leave_balance_days": 23,
+    "employment_status": "active",
+    "hire_date": "1403-09-19"
+  },
+  "1428": {
+    "emp_id": 1428,
+    "full_name": "پریسا نوری",
+    "department": "فروش",
+    "role": "employee",
+    "manager_id": 1011,
+    "leave_balance_days": 24,
+    "employment_status": "active",
+    "hire_date": "1404-10-23"
+  },
+  "1429": {
+    "emp_id": 1429,
+    "full_name": "مریم رضایی",
+    "department": "خرید",
+    "role": "employee",
+    "manager_id": 1012,
+    "leave_balance_days": 9,
+    "employment_status": "active",
+    "hire_date": "1402-02-04"
+  },
+  "1430": {
+    "emp_id": 1430,
+    "full_name": "مریم صادقی",
+    "department": "مالی",
+    "role": "employee",
+    "manager_id": 1013,
+    "leave_balance_days": 6,
+    "employment_status": "active",
+    "hire_date": "1403-08-12"
+  },
+  "1431": {
+    "emp_id": 1431,
+    "full_name": "سعید جعفری",
+    "department": "منابع انسانی",
+    "role": "employee",
+    "manager_id": 1019,
+    "leave_balance_days": 14,
+    "employment_status": "active",
+    "hire_date": "1401-02-10"
+  },
+  "1432": {
+    "emp_id": 1432,
+    "full_name": "پویا رضایی",
+    "department": "آی تی",
+    "role": "employee",
+    "manager_id": 1008,
+    "leave_balance_days": 20,
+    "employment_status": "active",
+    "hire_date": "1399-11-26"
+  },
+  "1433": {
+    "emp_id": 1433,
+    "full_name": "سینا قاسمی",
+    "department": "تولید",
+    "role": "employee",
+    "manager_id": 1009,
+    "leave_balance_days": 5,
+    "employment_status": "active",
+    "hire_date": "1401-09-14"
+  },
+  "1434": {
+    "emp_id": 1434,
+    "full_name": "بهرام اکبری",
+    "department": "فروش",
+    "role": "employee",
+    "manager_id": 1016,
+    "leave_balance_days": 5,
+    "employment_status": "active",
+    "hire_date": "1400-11-22"
+  },
+  "1435": {
+    "emp_id": 1435,
+    "full_name": "الهام رضایی",
+    "department": "خرید",
+    "role": "employee",
+    "manager_id": 1017,
+    "leave_balance_days": 6,
+    "employment_status": "active",
+    "hire_date": "1402-10-14"
+  },
+  "1436": {
+    "emp_id": 1436,
+    "full_name": "علی زارع",
+    "department": "مالی",
+    "role": "employee",
+    "manager_id": 1018,
+    "leave_balance_days": 8,
+    "employment_status": "active",
+    "hire_date": "1404-02-19"
+  },
+  "1437": {
+    "emp_id": 1437,
+    "full_name": "نازنین رحیمی",
+    "department": "منابع انسانی",
+    "role": "employee",
+    "manager_id": 1014,
+    "leave_balance_days": 6,
+    "employment_status": "active",
+    "hire_date": "1402-02-09"
+  },
+  "1438": {
+    "emp_id": 1438,
+    "full_name": "سمیرا عزیزی",
+    "department": "آی تی",
+    "role": "employee",
+    "manager_id": 1020,
+    "leave_balance_days": 12,
+    "employment_status": "active",
+    "hire_date": "1403-07-19"
+  },
+  "1439": {
+    "emp_id": 1439,
+    "full_name": "مریم نوری",
+    "department": "تولید",
+    "role": "employee",
+    "manager_id": 1009,
+    "leave_balance_days": 19,
+    "employment_status": "active",
+    "hire_date": "1400-11-23"
+  },
+  "1440": {
+    "emp_id": 1440,
+    "full_name": "ترانه اسدی",
+    "department": "فروش",
+    "role": "employee",
+    "manager_id": 1016,
+    "leave_balance_days": 4,
+    "employment_status": "active",
+    "hire_date": "1401-02-08"
+  },
+  "1441": {
+    "emp_id": 1441,
+    "full_name": "پویا رحیمی",
+    "department": "خرید",
+    "role": "employee",
+    "manager_id": 1017,
+    "leave_balance_days": 4,
+    "employment_status": "active",
+    "hire_date": "1403-07-14"
+  },
+  "1442": {
+    "emp_id": 1442,
+    "full_name": "سپیده سلیمانی",
+    "department": "مالی",
+    "role": "employee",
+    "manager_id": 1013,
+    "leave_balance_days": 15,
+    "employment_status": "active",
+    "hire_date": "1404-09-23"
+  },
+  "1443": {
+    "emp_id": 1443,
+    "full_name": "یلدا رحیمی",
+    "department": "منابع انسانی",
+    "role": "employee",
+    "manager_id": 1014,
+    "leave_balance_days": 4,
+    "employment_status": "active",
+    "hire_date": "1400-06-27"
+  },
+  "1444": {
+    "emp_id": 1444,
+    "full_name": "ترانه محمدی",
+    "department": "آی تی",
+    "role": "employee",
+    "manager_id": 1020,
+    "leave_balance_days": 0,
+    "employment_status": "active",
+    "hire_date": "1402-03-07"
+  },
+  "1445": {
+    "emp_id": 1445,
+    "full_name": "یلدا قاسمی",
+    "department": "تولید",
+    "role": "employee",
+    "manager_id": 1010,
+    "leave_balance_days": 13,
+    "employment_status": "active",
+    "hire_date": "1404-08-14"
+  },
+  "1446": {
+    "emp_id": 1446,
+    "full_name": "نیلوفر رحیمی",
+    "department": "فروش",
+    "role": "employee",
+    "manager_id": 1016,
+    "leave_balance_days": 0,
+    "employment_status": "active",
+    "hire_date": "1400-05-02"
+  },
+  "1447": {
+    "emp_id": 1447,
+    "full_name": "بهرام طاهری",
+    "department": "خرید",
+    "role": "employee",
+    "manager_id": 1017,
+    "leave_balance_days": 24,
+    "employment_status": "active",
+    "hire_date": "1402-10-24"
+  },
+  "1448": {
+    "emp_id": 1448,
+    "full_name": "یلدا قاسمی",
+    "department": "مالی",
+    "role": "employee",
+    "manager_id": 1018,
+    "leave_balance_days": 3,
+    "employment_status": "active",
+    "hire_date": "1401-09-27"
+  },
+  "1449": {
+    "emp_id": 1449,
+    "full_name": "نازنین نجفی",
+    "department": "منابع انسانی",
+    "role": "employee",
+    "manager_id": 1019,
+    "leave_balance_days": 24,
+    "employment_status": "active",
+    "hire_date": "1404-08-18"
+  },
+  "1450": {
+    "emp_id": 1450,
+    "full_name": "شادی کریمی",
+    "department": "آی تی",
+    "role": "employee",
+    "manager_id": 1008,
+    "leave_balance_days": 20,
+    "employment_status": "active",
+    "hire_date": "1400-05-28"
+  },
+  "1451": {
+    "emp_id": 1451,
+    "full_name": "پریسا موسوی",
+    "department": "تولید",
+    "role": "employee",
+    "manager_id": 1009,
+    "leave_balance_days": 2,
+    "employment_status": "active",
+    "hire_date": "1402-02-25"
+  },
+  "1452": {
+    "emp_id": 1452,
+    "full_name": "فرهاد اکبری",
+    "department": "فروش",
+    "role": "employee",
+    "manager_id": 1011,
+    "leave_balance_days": 22,
+    "employment_status": "active",
+    "hire_date": "1401-12-20"
+  },
+  "1453": {
+    "emp_id": 1453,
+    "full_name": "کیانوش مرادی",
+    "department": "خرید",
+    "role": "employee",
+    "manager_id": 1017,
+    "leave_balance_days": 6,
+    "employment_status": "active",
+    "hire_date": "1400-01-19"
+  },
+  "1454": {
+    "emp_id": 1454,
+    "full_name": "نازنین موسوی",
+    "department": "مالی",
+    "role": "employee",
+    "manager_id": 1018,
+    "leave_balance_days": 5,
+    "employment_status": "active",
+    "hire_date": "1401-12-10"
+  },
+  "1455": {
+    "emp_id": 1455,
+    "full_name": "سپیده موسوی",
+    "department": "منابع انسانی",
+    "role": "employee",
+    "manager_id": 1019,
+    "leave_balance_days": 16,
+    "employment_status": "active",
+    "hire_date": "1404-02-05"
+  },
+  "1456": {
+    "emp_id": 1456,
+    "full_name": "رضا موسوی",
+    "department": "آی تی",
+    "role": "employee",
+    "manager_id": 1020,
+    "leave_balance_days": 4,
+    "employment_status": "active",
+    "hire_date": "1404-03-08"
+  },
+  "1457": {
+    "emp_id": 1457,
+    "full_name": "سارا نجفی",
+    "department": "تولید",
+    "role": "employee",
+    "manager_id": 1009,
+    "leave_balance_days": 21,
+    "employment_status": "active",
+    "hire_date": "1402-08-05"
+  },
+  "1458": {
+    "emp_id": 1458,
+    "full_name": "نگار سلیمانی",
+    "department": "فروش",
+    "role": "employee",
+    "manager_id": 1016,
+    "leave_balance_days": 20,
+    "employment_status": "active",
+    "hire_date": "1399-07-17"
+  },
+  "1459": {
+    "emp_id": 1459,
+    "full_name": "زهرا جعفری",
+    "department": "خرید",
+    "role": "employee",
+    "manager_id": 1017,
+    "leave_balance_days": 10,
+    "employment_status": "active",
+    "hire_date": "1403-01-28"
+  },
+  "1460": {
+    "emp_id": 1460,
+    "full_name": "مهسا عزیزی",
+    "department": "مالی",
+    "role": "employee",
+    "manager_id": 1013,
+    "leave_balance_days": 11,
+    "employment_status": "active",
+    "hire_date": "1399-09-13"
+  },
+  "1461": {
+    "emp_id": 1461,
+    "full_name": "شادی نجفی",
+    "department": "منابع انسانی",
+    "role": "employee",
+    "manager_id": 1014,
+    "leave_balance_days": 8,
+    "employment_status": "active",
+    "hire_date": "1401-05-11"
+  },
+  "1462": {
+    "emp_id": 1462,
+    "full_name": "سپیده ملکی",
+    "department": "آی تی",
+    "role": "employee",
+    "manager_id": 1008,
+    "leave_balance_days": 10,
+    "employment_status": "active",
+    "hire_date": "1404-01-02"
+  },
+  "1463": {
+    "emp_id": 1463,
+    "full_name": "مهسا رضایی",
+    "department": "تولید",
+    "role": "employee",
+    "manager_id": 1009,
+    "leave_balance_days": 5,
+    "employment_status": "active",
+    "hire_date": "1402-08-01"
+  },
+  "1464": {
+    "emp_id": 1464,
+    "full_name": "میلاد زارع",
+    "department": "فروش",
+    "role": "employee",
+    "manager_id": 1016,
+    "leave_balance_days": 20,
+    "employment_status": "active",
+    "hire_date": "1401-03-28"
+  },
+  "1465": {
+    "emp_id": 1465,
+    "full_name": "امیر عزیزی",
+    "department": "خرید",
+    "role": "employee",
+    "manager_id": 1017,
+    "leave_balance_days": 2,
+    "employment_status": "active",
+    "hire_date": "1401-11-21"
+  },
+  "1466": {
+    "emp_id": 1466,
+    "full_name": "رضا سلیمانی",
+    "department": "مالی",
+    "role": "employee",
+    "manager_id": 1013,
+    "leave_balance_days": 23,
+    "employment_status": "active",
+    "hire_date": "1404-04-14"
+  },
+  "1467": {
+    "emp_id": 1467,
+    "full_name": "سعید رضایی",
+    "department": "منابع انسانی",
+    "role": "employee",
+    "manager_id": 1014,
+    "leave_balance_days": 2,
+    "employment_status": "active",
+    "hire_date": "1400-10-08"
+  },
+  "1468": {
+    "emp_id": 1468,
+    "full_name": "علی رضایی",
+    "department": "آی تی",
+    "role": "employee",
+    "manager_id": 1020,
+    "leave_balance_days": 3,
+    "employment_status": "active",
+    "hire_date": "1402-12-05"
+  },
+  "1469": {
+    "emp_id": 1469,
+    "full_name": "مهدی شریفی",
+    "department": "تولید",
+    "role": "employee",
+    "manager_id": 1010,
+    "leave_balance_days": 23,
+    "employment_status": "active",
+    "hire_date": "1399-02-11"
+  },
+  "1470": {
+    "emp_id": 1470,
+    "full_name": "کاوه کاظمی",
+    "department": "فروش",
+    "role": "employee",
+    "manager_id": 1016,
+    "leave_balance_days": 24,
+    "employment_status": "active",
+    "hire_date": "1400-11-22"
+  },
+  "1471": {
+    "emp_id": 1471,
+    "full_name": "مهدی قاسمی",
+    "department": "خرید",
+    "role": "employee",
+    "manager_id": 1012,
+    "leave_balance_days": 19,
+    "employment_status": "active",
+    "hire_date": "1404-03-15"
+  },
+  "1472": {
+    "emp_id": 1472,
+    "full_name": "فرهاد عزیزی",
+    "department": "مالی",
+    "role": "employee",
+    "manager_id": 1018,
+    "leave_balance_days": 13,
+    "employment_status": "active",
+    "hire_date": "1403-11-15"
+  },
+  "1473": {
+    "emp_id": 1473,
+    "full_name": "امیر حیدری",
+    "department": "منابع انسانی",
+    "role": "employee",
+    "manager_id": 1014,
+    "leave_balance_days": 24,
+    "employment_status": "active",
+    "hire_date": "1399-10-24"
+  },
+  "1474": {
+    "emp_id": 1474,
+    "full_name": "مریم نادری",
+    "department": "آی تی",
+    "role": "employee",
+    "manager_id": 1020,
+    "leave_balance_days": 4,
+    "employment_status": "active",
+    "hire_date": "1400-05-21"
+  },
+  "1475": {
+    "emp_id": 1475,
+    "full_name": "سینا طاهری",
+    "department": "تولید",
+    "role": "employee",
+    "manager_id": 1009,
+    "leave_balance_days": 23,
+    "employment_status": "active",
+    "hire_date": "1403-05-25"
+  },
+  "1476": {
+    "emp_id": 1476,
+    "full_name": "کاوه فرهادی",
+    "department": "فروش",
+    "role": "employee",
+    "manager_id": 1011,
+    "leave_balance_days": 16,
+    "employment_status": "active",
+    "hire_date": "1400-12-13"
+  },
+  "1477": {
+    "emp_id": 1477,
+    "full_name": "رضا اکبری",
+    "department": "خرید",
+    "role": "employee",
+    "manager_id": 1017,
+    "leave_balance_days": 7,
+    "employment_status": "active",
+    "hire_date": "1402-07-04"
+  },
+  "1478": {
+    "emp_id": 1478,
+    "full_name": "نیلوفر عزیزی",
+    "department": "مالی",
+    "role": "employee",
+    "manager_id": 1013,
+    "leave_balance_days": 16,
+    "employment_status": "active",
+    "hire_date": "1399-06-11"
+  },
+  "1479": {
+    "emp_id": 1479,
+    "full_name": "فاطمه ملکی",
+    "department": "منابع انسانی",
+    "role": "employee",
+    "manager_id": 1014,
+    "leave_balance_days": 13,
+    "employment_status": "active",
+    "hire_date": "1401-09-22"
+  },
+  "1480": {
+    "emp_id": 1480,
+    "full_name": "هدی بهرامی",
+    "department": "آی تی",
+    "role": "employee",
+    "manager_id": 1008,
+    "leave_balance_days": 18,
+    "employment_status": "active",
+    "hire_date": "1399-01-09"
+  },
+  "1481": {
+    "emp_id": 1481,
+    "full_name": "حسین ترابی",
+    "department": "تولید",
+    "role": "employee",
+    "manager_id": 1009,
+    "leave_balance_days": 12,
+    "employment_status": "active",
+    "hire_date": "1403-05-21"
+  },
+  "1482": {
+    "emp_id": 1482,
+    "full_name": "شادی زارع",
+    "department": "فروش",
+    "role": "employee",
+    "manager_id": 1016,
+    "leave_balance_days": 20,
+    "employment_status": "active",
+    "hire_date": "1403-09-20"
+  },
+  "1483": {
+    "emp_id": 1483,
+    "full_name": "مسعود حسینی",
+    "department": "خرید",
+    "role": "employee",
+    "manager_id": 1012,
+    "leave_balance_days": 16,
+    "employment_status": "active",
+    "hire_date": "1400-03-18"
+  },
+  "1484": {
+    "emp_id": 1484,
+    "full_name": "الهام اسدی",
+    "department": "مالی",
+    "role": "employee",
+    "manager_id": 1018,
+    "leave_balance_days": 20,
+    "employment_status": "active",
+    "hire_date": "1404-11-03"
+  },
+  "1485": {
+    "emp_id": 1485,
+    "full_name": "شادی کبیری",
+    "department": "منابع انسانی",
+    "role": "employee",
+    "manager_id": 1019,
+    "leave_balance_days": 7,
+    "employment_status": "active",
+    "hire_date": "1399-04-03"
+  },
+  "1486": {
+    "emp_id": 1486,
+    "full_name": "پویا جعفری",
+    "department": "آی تی",
+    "role": "employee",
+    "manager_id": 1020,
+    "leave_balance_days": 1,
+    "employment_status": "active",
+    "hire_date": "1401-11-24"
+  },
+  "1487": {
+    "emp_id": 1487,
+    "full_name": "آرش کریمی",
+    "department": "تولید",
+    "role": "employee",
+    "manager_id": 1015,
+    "leave_balance_days": 4,
+    "employment_status": "inactive",
+    "hire_date": "1404-01-06"
+  },
+  "1488": {
+    "emp_id": 1488,
+    "full_name": "مریم قاسمی",
+    "department": "فروش",
+    "role": "employee",
+    "manager_id": 1016,
+    "leave_balance_days": 23,
+    "employment_status": "active",
+    "hire_date": "1401-03-12"
+  },
+  "1489": {
+    "emp_id": 1489,
+    "full_name": "مسعود کبیری",
+    "department": "خرید",
+    "role": "employee",
+    "manager_id": 1012,
+    "leave_balance_days": 24,
+    "employment_status": "active",
+    "hire_date": "1399-06-26"
+  },
+  "1490": {
+    "emp_id": 1490,
+    "full_name": "مسعود قاسمی",
+    "department": "مالی",
+    "role": "employee",
+    "manager_id": 1018,
+    "leave_balance_days": 22,
+    "employment_status": "active",
+    "hire_date": "1403-11-03"
+  },
+  "1491": {
+    "emp_id": 1491,
+    "full_name": "مهسا قاسمی",
+    "department": "منابع انسانی",
+    "role": "employee",
+    "manager_id": 1019,
+    "leave_balance_days": 15,
+    "employment_status": "active",
+    "hire_date": "1403-03-12"
+  },
+  "1492": {
+    "emp_id": 1492,
+    "full_name": "احسان بهرامی",
+    "department": "آی تی",
+    "role": "employee",
+    "manager_id": 1008,
+    "leave_balance_days": 18,
+    "employment_status": "active",
+    "hire_date": "1404-12-04"
+  },
+  "1493": {
+    "emp_id": 1493,
+    "full_name": "آزاده رضایی",
+    "department": "تولید",
+    "role": "employee",
+    "manager_id": 1009,
+    "leave_balance_days": 0,
+    "employment_status": "active",
+    "hire_date": "1400-01-16"
+  },
+  "1494": {
+    "emp_id": 1494,
+    "full_name": "فاطمه ترابی",
+    "department": "فروش",
+    "role": "employee",
+    "manager_id": 1016,
+    "leave_balance_days": 1,
+    "employment_status": "active",
+    "hire_date": "1403-12-24"
+  },
+  "1495": {
+    "emp_id": 1495,
+    "full_name": "بهرام احمدی",
+    "department": "خرید",
+    "role": "employee",
+    "manager_id": 1017,
+    "leave_balance_days": 23,
+    "employment_status": "active",
+    "hire_date": "1401-05-27"
+  },
+  "1496": {
+    "emp_id": 1496,
+    "full_name": "سپیده نوری",
+    "department": "مالی",
+    "role": "employee",
+    "manager_id": 1013,
+    "leave_balance_days": 21,
+    "employment_status": "active",
+    "hire_date": "1399-03-08"
+  },
+  "1497": {
+    "emp_id": 1497,
+    "full_name": "الهام حسینی",
+    "department": "منابع انسانی",
+    "role": "employee",
+    "manager_id": 1014,
+    "leave_balance_days": 9,
+    "employment_status": "active",
+    "hire_date": "1401-06-03"
+  },
+  "1498": {
+    "emp_id": 1498,
+    "full_name": "علی نوری",
+    "department": "آی تی",
+    "role": "employee",
+    "manager_id": 1020,
+    "leave_balance_days": 18,
+    "employment_status": "active",
+    "hire_date": "1401-12-20"
+  },
+  "1499": {
+    "emp_id": 1499,
+    "full_name": "مهسا نوری",
+    "department": "تولید",
+    "role": "employee",
+    "manager_id": 1009,
+    "leave_balance_days": 15,
+    "employment_status": "active",
+    "hire_date": "1400-12-18"
+  },
+  "1500": {
+    "emp_id": 1500,
+    "full_name": "حامد رضایی",
+    "department": "فروش",
+    "role": "employee",
+    "manager_id": 1011,
+    "leave_balance_days": 0,
+    "employment_status": "active",
+    "hire_date": "1400-09-12"
+  }
+}

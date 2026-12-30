@@ -1,0 +1,18 @@
+{
+  "company_name": "کارخانه صنعتی نمونه",
+  "current_reference_date": "1405-10-03",
+  "max_consecutive_days": 10,
+  "allow_negative_balance": false,
+  "allow_concurrent_substitute": false,
+  "escalate_to_skip_level_manager_if_on_leave": true,
+  "requires_substitute": true,
+  "approval_flow": [
+    "substitute",
+    "manager"
+  ],
+  "holidays": [
+    "1405-10-22",
+    "1405-11-22",
+    "1405-12-29"
+  ]
+}
